@@ -42,7 +42,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@lhci/cli": "^0.18.0",
-    "@santi020k/astro-doctor": "^1.4.0",
+    "@santi020k/astro-doctor": "^2.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "@vitest/coverage-v8": "^5.1.2",
     "dependency-cruiser": "^18.9.1",
