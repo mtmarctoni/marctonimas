@@ -31,26 +31,26 @@
     "lighthouse": "lhci autorun"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "@astrojs/sitemap": "^3.7.8",
     "astro": "^7.5.3",
-    "ethers": "^6.17.0",
+    "ethers": "^6.18.0",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
-    "@lhci/cli": "^0.15.1",
+    "@biomejs/biome": "^2.6.11",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@lhci/cli": "^0.18.0",
     "@santi020k/astro-doctor": "^1.4.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@vitest/coverage-v8": "^5.0.3",
-    "dependency-cruiser": "^18.5.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitest/coverage-v8": "^5.1.2",
+    "dependency-cruiser": "^18.9.1",
     "husky": "^9.1.7",
-    "knip": "^6.39.0",
-    "lint-staged": "^17.6.0",
-    "tailwindcss": "^4.3.3",
-    "vitest": "^5.0.3"
+    "knip": "^6.57.0",
+    "lint-staged": "^17.7.1",
+    "tailwindcss": "^4.3.5",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "*.{js,ts,astro}": [
