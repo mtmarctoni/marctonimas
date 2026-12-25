@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import { CertificateIcon } from "@/utils/icons";
 
 interface Certificate {
@@ -30,8 +31,8 @@ const { issuer, issuerLink, icon, iconDark, certificates, button, inProgress } =
     <div class="relative flex-shrink-0">
       <div class="absolute -inset-0.5 bg-gradient-to-r from-primary to-secondary rounded-full opacity-20 blur"></div>
       <div class="relative w-16 h-16 rounded-full bg-bg-alt flex items-center justify-center">
-        {icon && <img src={icon} alt={issuer} class="w-12 h-12 text-white dark:hidden" loading="lazy" />}
-        {iconDark && <img src={iconDark} alt={issuer} class="w-12 h-12 text-white hidden dark:block" loading="lazy" />}
+        {icon && <Image src={icon} alt={issuer} width={48} height={48} class="w-12 h-12 text-white dark:hidden" loading="lazy" />}
+        {iconDark && <Image src={iconDark} alt={issuer} width={48} height={48} class="w-12 h-12 text-white hidden dark:block" loading="lazy" />}
         {!icon && !iconDark && <CertificateIcon class="w-6 h-6 text-primary" />}
       </div>
     </div>
