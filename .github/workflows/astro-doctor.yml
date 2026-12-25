@@ -30,7 +30,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run Astro Doctor
-        uses: santi020k/astro-doctor@v2
+        uses: santi020k/astro-doctor@49c118c4498b8c94b4ea7193e53719cad418c6fe # v2.0.0
         with:
           fail-on: error
           min-score: 90
