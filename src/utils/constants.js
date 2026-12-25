@@ -1,4 +1,3 @@
-export const MY_NAME = "Marc Antoni Mas";
 export const MY_NAME_LOGO = "Marc Toni Mas";
 export const MY_MTM = "MTM";
 export const MY_LINKEDIN = "marctonimas";

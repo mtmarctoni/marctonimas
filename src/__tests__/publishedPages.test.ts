@@ -78,8 +78,8 @@ describe("published pages", () => {
   it("all give the same site name", () => {
     for (const file of files.filter((file) => file.endsWith(".html"))) {
       const html = read(file);
-      expect(find(html, /"@type":"WebSite","name":"([^"]+)"/)).toBe("Marc Antoni Mas");
-      expect(find(html, /<meta property="og:site_name" content="([^"]+)"/)).toBe("Marc Antoni Mas");
+      expect(find(html, /"@type":"WebSite","name":"([^"]+)"/)).toBe("Marc Toni Mas");
+      expect(find(html, /<meta property="og:site_name" content="([^"]+)"/)).toBe("Marc Toni Mas");
     }
   });
 
