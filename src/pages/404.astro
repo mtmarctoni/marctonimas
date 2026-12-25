@@ -1,0 +1,43 @@
+---
+import Layout from "@/layouts/Layout.astro";
+
+// One page for both languages: the host sends it for every unknown address, also under /es/.
+const messages = [
+  {
+    lang: "en",
+    title: "Page not found",
+    text: "This page doesn't exist or has moved.",
+    link: "Go to the home page",
+    href: "/",
+  },
+  {
+    lang: "es",
+    title: "Página no encontrada",
+    text: "Esta página no existe o ha cambiado de dirección.",
+    link: "Ir a la página de inicio",
+    href: "/es/",
+  },
+];
+---
+
+<Layout
+  title="Page not found | Página no encontrada"
+  description="This page doesn't exist. Esta página no existe."
+  noIndex
+>
+  <div class="mx-auto max-w-3xl px-5 pt-32 pb-16 text-center sm:pt-36 sm:pb-24">
+    <h1 class="text-4xl font-bold">404</h1>
+    {messages.map(({ lang, title, text, link, href }) => (
+      <section lang={lang} class="mt-12">
+        <h2 class="text-2xl font-semibold">{title}</h2>
+        <p class="mt-3 text-fg-secondary">{text}</p>
+        <a
+          href={href}
+          class="mt-6 inline-block px-6 py-3 bg-gradient-to-r from-primary to-secondary text-bg font-medium rounded-lg"
+        >
+          {link}
+        </a>
+      </section>
+    ))}
+  </div>
+</Layout>
