@@ -8,7 +8,7 @@ export function getLangFromUrl(url) {
 }
 
 // Dictionary of translations
-const translations = {
+export const translations = {
   en: {
     "site.cvLink": "/transcripts/CV_MarcToniMas.pdf",
     "site.title": MY_NAME_LOGO,
@@ -205,6 +205,7 @@ const translations = {
   es: {
     "site.cvLink": "/transcripts/CV_MarcToniMas_ES.pdf",
     "site.title": "Portafolio de Desarrollador Web3",
+    "site.description": "Portafolio de Marc Toni Mas, desarrollador Web3",
     "site.keywords":
       "web3, blockchain, desarrollador full stack, ingeniero de software, portafolio",
 
@@ -396,7 +397,6 @@ const translations = {
       "Para ofrecer un servicio genuino, hay que agregar algo que no se compra ni se mide con dinero, y eso es sinceridad e integridad.",
     "contact.description":
       "¿Interesado en trabajar juntos? ¿Tienes un proyecto en mente? ¡No dudes en contactarme!",
-    "contact.social_media": "Encuéntrame en",
     "contact.cta": "Contáctame",
 
     // Footer
