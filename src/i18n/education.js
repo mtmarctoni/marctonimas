@@ -1,7 +1,7 @@
 export const education = {
   en: {
     title: "Education",
-    subtitle: "Key Achievments",
+    subtitle: "Key Achievements",
     transcriptButton: "View Official Transcript",
     educationList: [
       {
@@ -21,13 +21,13 @@ export const education = {
         id: 2,
         img: "/media/uniwien-logo.webp",
         imgD: "/media/uniwien-logo-dark.webp",
-        degree: "Erasmus Semester, Physics",
+        degree: "Erasmus Exchange, Physics",
         university: "Universität Wien",
         link: "https://www.univie.ac.at",
-        year: "Winter Semester 2018",
+        year: "January - June 2018",
         city: "Vienna",
         description:
-          "Completed a semester at the University of Vienna, focusing on advanced quantum physics. Excelled in Quantum Thermodynamics, Optics, and Mechanics courses. This experience deepened my understanding of quantum concepts and provided international academic exposure.",
+          "An Erasmus semester at the University of Vienna, from January to June 2018. I took Quantum physics II, and Thermodynamics and statistical mechanics. In the same months I kept working remotely on my molecular dynamics research for ICMAB-CSIC.",
         transcript: "",
       },
       {
@@ -78,13 +78,13 @@ export const education = {
         id: 2,
         img: "/media/uniwien-logo.webp",
         imgD: "/media/uniwien-logo-dark.webp",
-        degree: "Semestre Erasmus, Física",
+        degree: "Erasmus, Física",
         university: "Universität Wien",
         link: "https://www.univie.ac.at",
-        year: "Semestre de Invierno 2018",
+        year: "Enero - Junio 2018",
         city: "Viena",
         description:
-          "Realización de un semestre de estudios en la Universidad de Viena, con enfoque en física cuántica avanzada. Esta experiencia internacional permitió profundizar en conceptos cuánticos complejos y ampliar la perspectiva académica en un entorno multicultural.",
+          "Un semestre Erasmus en la Universidad de Viena, de enero a junio de 2018. Cursé Física Cuántica II y Termodinámica y Mecánica Estadística. En esos meses seguí trabajando en remoto en mi investigación de dinámica molecular para el ICMAB-CSIC.",
         transcript: "",
       },
       {
