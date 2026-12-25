@@ -59,7 +59,7 @@ jobs:
         run: pnpm install --frozen-lockfile --prefer-offline
 
       - name: Biome check
-        run: pnpm exec biome check src/
+        run: pnpm run lint
 
   astro-check:
     name: Astro Check
