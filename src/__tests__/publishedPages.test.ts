@@ -51,6 +51,16 @@ describe("published pages", () => {
     }
   });
 
+  it("share an image that exists", () => {
+    for (const path of paths) {
+      const html = page(path);
+      const ogImage = find(html, /<meta property="og:image" content="([^"]+)"/);
+      const twitterImage = find(html, /<meta name="twitter:image" content="([^"]+)"/);
+      expect(files).toContain(ogImage?.replace(`${SITE}/`, ""));
+      expect(files).toContain(twitterImage?.replace(`${SITE}/`, ""));
+    }
+  });
+
   it("are all in the sitemap that robots.txt names", () => {
     const index = find(read("robots.txt"), /^Sitemap: https:\/\/marctonimas\.com\/(.+)$/m) ?? "";
     expect(files).toContain(index);
