@@ -51,7 +51,7 @@
     "vitest": "^5.1.2"
   },
   "lint-staged": {
-    "*.{js,ts,astro}": [
+    "*.{js,mjs,ts,astro}": [
       "biome check --write --no-errors-on-unmatched"
     ],
     "*.{json,md,yml,yaml}": [
