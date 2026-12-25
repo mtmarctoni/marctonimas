@@ -15,6 +15,7 @@ describe("published pages", () => {
   const read = (file: string) => readFileSync(join(outDir, file), "utf8");
   const page = (path: string) => read(join(path, "index.html"));
   const find = (text: string, pattern: RegExp) => text.match(pattern)?.[1];
+  const locations = (xml: string) => xml.match(/(?<=<loc>)[^<]+/g) ?? [];
 
   beforeAll(async () => {
     outDir = mkdtempSync(join(tmpdir(), "marctonimas-"));
@@ -48,5 +49,12 @@ describe("published pages", () => {
         ["x-default", `${SITE}${english}`],
       ]);
     }
+  });
+
+  it("are all in the sitemap that robots.txt names", () => {
+    const index = find(read("robots.txt"), /^Sitemap: https:\/\/marctonimas\.com\/(.+)$/m) ?? "";
+    expect(files).toContain(index);
+    const listed = locations(read(index)).flatMap((url) => locations(read(url.replace(SITE, ""))));
+    expect(listed.sort()).toEqual(paths.map((path) => `${SITE}${path}`).sort());
   });
 });
