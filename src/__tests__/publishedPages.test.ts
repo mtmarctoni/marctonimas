@@ -1,4 +1,4 @@
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { build } from "astro";
@@ -65,6 +65,21 @@ describe("published pages", () => {
       const twitterImage = find(html, /<meta name="twitter:image" content="([^"]+)"/);
       expect(files).toContain(ogImage?.replace(`${SITE}/`, ""));
       expect(files).toContain(twitterImage?.replace(`${SITE}/`, ""));
+    }
+  });
+
+  it("send small pictures on the home page", () => {
+    const kilobytes = (url: string) => statSync(join(outDir, url)).size / 1024;
+    for (const path of ["/", "/es/"]) {
+      const html = page(path);
+      const pictures = [...html.matchAll(/<img[^>]*>/g)].flatMap(
+        ([tag]) => tag.match(/\/[^\s"]+\.(?:png|jpe?g|webp)/g) ?? [],
+      );
+      const backgrounds = html.match(/(?<=background-image: url\()[^)]+/g) ?? [];
+      expect(pictures.length).toBeGreaterThan(0);
+      expect(backgrounds.length).toBeGreaterThan(0);
+      expect(pictures.filter((url) => kilobytes(url) > 200)).toEqual([]);
+      expect(backgrounds.filter((url) => kilobytes(url) > 5)).toEqual([]);
     }
   });
 

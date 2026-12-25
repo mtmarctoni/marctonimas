@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets";
+import profilePicture from "@/assets/profile-picture.jpeg";
 import SectionContainer from "@/components/containers/SectionContainer.astro";
 import BackgroundBlobs from "@/components/ui/BackgroundBlobs.astro";
 import RichText from "@/components/ui/RichText.astro";
@@ -59,10 +60,10 @@ const keyAttributes = [
             class="profile-image relative rounded-full overflow-hidden w-64 h-64 lg:w-80 lg:h-80"
           >
             <Image
-              src="/profile-picture.jpeg"
+              src={profilePicture}
               alt={t("person.name") + " profile picture"}
-              width={500}
-              height={500}
+              width={320}
+              densities={[1, 2, 2.5]}
               class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
             />
           </div>
