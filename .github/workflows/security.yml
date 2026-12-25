@@ -7,6 +7,7 @@ on:
     branches: [main]
   schedule:
     - cron: "0 9 * * 1"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -22,17 +23,14 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Fetch all branches
-        run: |
-          git fetch origin --tags
-          git branch main origin/main 2>/dev/null || true
-
       - name: TruffleHog OSS
-        uses: trufflesecurity/trufflehog@main
+        # Without base and head, the action scans the new commits of a push or a pull
+        # request, and the whole history on a scheduled or manual run.
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47 # v3.101.0
         with:
           path: ./
-          base: "${{ github.event_name == 'push' && github.event.before || github.event.repository.default_branch }}"
-          head: "${{ github.event_name == 'push' && github.event.after || 'HEAD' }}"
+          # Dependabot updates the line above but not this one. Keep them the same.
+          version: "3.101.0"
           extra_args: --only-verified
 
   codeql:
