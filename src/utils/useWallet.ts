@@ -70,6 +70,30 @@ let listenersAttached = false;
 // one is out of date: its result and its error are ignored.
 let walletChanges = 0;
 
+// The wallet keeps giving this site access after "Disconnect". So the visitor's choice is
+// remembered here, and the next page load does not connect again.
+const DISCONNECTED_STORAGE_KEY = "walletDisconnected";
+
+const setDisconnectedByVisitor = (disconnected: boolean): void => {
+  try {
+    if (disconnected) {
+      localStorage.setItem(DISCONNECTED_STORAGE_KEY, "true");
+    } else {
+      localStorage.removeItem(DISCONNECTED_STORAGE_KEY);
+    }
+  } catch {
+    // Storage can be unavailable (private mode); the button still works on this page.
+  }
+};
+
+const isDisconnectedByVisitor = (): boolean => {
+  try {
+    return localStorage.getItem(DISCONNECTED_STORAGE_KEY) !== null;
+  } catch {
+    return false;
+  }
+};
+
 const getNetworkInfo = (chain: Network): NetworkInfo => {
   const meta = Networks[String(chain.chainId)];
   return {
@@ -82,7 +106,7 @@ const getNetworkInfo = (chain: Network): NetworkInfo => {
 
 const handleAccountsChanged = async (accounts: unknown): Promise<void> => {
   if ((accounts as string[]).length === 0) {
-    await disconnectWallet();
+    await resetWallet();
   } else {
     await refreshWallet();
   }
@@ -94,7 +118,7 @@ const refreshWallet = async (): Promise<void> => {
     await setupProvider();
   } catch (error) {
     console.error("Error refreshing wallet:", error);
-    await disconnectWallet();
+    await resetWallet();
   }
 };
 
@@ -143,6 +167,7 @@ export const connectWallet = async (): Promise<boolean> => {
     state.clientHasWallet = true;
     try {
       await setupProvider();
+      if (state.isConnected) setDisconnectedByVisitor(false);
       return state.isConnected;
     } catch (error) {
       console.error("Error connecting wallet:", error);
@@ -154,7 +179,7 @@ export const connectWallet = async (): Promise<boolean> => {
   return false;
 };
 
-export const disconnectWallet = async (): Promise<void> => {
+const resetWallet = async (): Promise<void> => {
   walletChanges++;
   detachListeners();
   try {
@@ -170,8 +195,13 @@ export const disconnectWallet = async (): Promise<void> => {
   emit();
 };
 
+export const disconnectWallet = async (): Promise<void> => {
+  setDisconnectedByVisitor(true);
+  await resetWallet();
+};
+
 export const checkConnection = async (): Promise<void> => {
-  if (!window.ethereum) return;
+  if (!window.ethereum || isDisconnectedByVisitor()) return;
   try {
     const accounts = (await window.ethereum.request({
       method: "eth_accounts",

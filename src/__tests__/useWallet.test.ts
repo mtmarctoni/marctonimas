@@ -36,6 +36,17 @@ describe("wallet", () => {
     expect(shown).toMatchObject({ isConnected: true, account: ALICE, balance: "2" });
   };
 
+  // Starts with a fresh module, like every page load. The browser's storage stays.
+  const loadPage = async () => {
+    vi.resetModules();
+    useWallet = await import("@/utils/useWallet");
+    const draw = () => {
+      shown = { ...useWallet.getWalletState() };
+    };
+    draw();
+    useWallet.subscribeWallet(draw);
+  };
+
   beforeEach(async () => {
     wallet.accounts = [ALICE];
     wallet.chainId = 1n;
@@ -48,13 +59,14 @@ describe("wallet", () => {
         removeListener: (event: string) => events.delete(event),
       },
     });
-    vi.spyOn(console, "error").mockImplementation(() => {});
-
-    vi.resetModules();
-    useWallet = await import("@/utils/useWallet");
-    useWallet.subscribeWallet(() => {
-      shown = { ...useWallet.getWalletState() };
+    const stored = new Map<string, string>();
+    vi.stubGlobal("localStorage", {
+      getItem: (key: string) => stored.get(key) ?? null,
+      setItem: (key: string, value: string) => stored.set(key, value),
+      removeItem: (key: string) => stored.delete(key),
     });
+    vi.spyOn(console, "error").mockImplementation(() => {});
+    await loadPage();
   });
 
   afterEach(() => {
@@ -139,6 +151,63 @@ describe("wallet", () => {
     await useWallet.disconnectWallet();
     expect(shown).toMatchObject(DISCONNECTED);
     expect(events.size).toBe(0);
+  });
+
+  it("stays disconnected on the next page load after the visitor disconnects", async () => {
+    await connect();
+    await useWallet.disconnectWallet();
+
+    await loadPage();
+    await useWallet.checkConnection();
+    expect(shown).toMatchObject(DISCONNECTED);
+  });
+
+  it("remembers the disconnect when an older click is answered after it", async () => {
+    const slow = Promise.withResolvers<bigint>();
+    wallet.getBalance.mockReturnValueOnce(slow.promise);
+    const firstClick = useWallet.connectWallet();
+    await vi.waitFor(() => expect(wallet.getBalance).toHaveBeenCalledTimes(1));
+    await connect();
+    await useWallet.disconnectWallet();
+    slow.resolve(1n);
+    expect(await firstClick).toBe(false);
+
+    await loadPage();
+    await useWallet.checkConnection();
+    expect(shown).toMatchObject(DISCONNECTED);
+  });
+
+  it("connects on load again after the visitor connects again", async () => {
+    await connect();
+    await useWallet.disconnectWallet();
+    await connect();
+
+    await loadPage();
+    await useWallet.checkConnection();
+    expect(shown).toMatchObject({ isConnected: true, account: ALICE });
+  });
+
+  it("connects on load again after a failed refresh, which is not the visitor's choice", async () => {
+    await connect();
+    wallet.getBalance.mockRejectedValueOnce(new Error("RPC down"));
+    await fire("chainChanged", "0x89");
+    expect(shown).toMatchObject(DISCONNECTED);
+
+    await loadPage();
+    await useWallet.checkConnection();
+    expect(shown).toMatchObject({ isConnected: true, account: ALICE });
+  });
+
+  it("connects and disconnects when the browser blocks storage", async () => {
+    const blocked = () => {
+      throw new Error("The operation is insecure.");
+    };
+    vi.stubGlobal("localStorage", { getItem: blocked, setItem: blocked, removeItem: blocked });
+    await useWallet.checkConnection();
+    expect(shown).toMatchObject({ isConnected: true, account: ALICE });
+    await useWallet.disconnectWallet();
+    expect(shown).toMatchObject(DISCONNECTED);
+    await connect();
   });
 
   it("keeps the newest answer when the account and the network change together", async () => {
