@@ -3,7 +3,7 @@ import NavBar from "@/components/navigation/NavBar.astro";
 import Footer from "@/components/sections/Footer.astro";
 import "@/styles/global.css";
 import { useTranslations } from "@/i18n/utils";
-import { MY_NAME } from "@/utils/constants";
+import { MY_NAME_LOGO } from "@/utils/constants";
 
 interface Props {
   title: string;
@@ -43,7 +43,7 @@ const hreflangLinks = [
 const webSiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: MY_NAME,
+  name: MY_NAME_LOGO,
   url: publicUrl("/"),
   description: t("site.description"),
 };
@@ -82,7 +82,7 @@ const personSchema = {
     <meta property="og:image" content={ogImage || defaultOgImageUrl} />
     {!noIndex && <meta property="og:url" content={pageUrl} />}
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={MY_NAME} />
+    <meta property="og:site_name" content={MY_NAME_LOGO} />
 
     {
       !noIndex && hreflangLinks.map((link) => (
