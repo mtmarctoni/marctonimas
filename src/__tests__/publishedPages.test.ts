@@ -74,4 +74,12 @@ describe("published pages", () => {
     const listed = locations(read(index)).flatMap((url) => locations(read(url.replace(SITE, ""))));
     expect(listed.sort()).toEqual(paths.map((path) => `${SITE}${path}`).sort());
   });
+
+  it("all give the same site name", () => {
+    for (const file of files.filter((file) => file.endsWith(".html"))) {
+      const html = read(file);
+      expect(find(html, /"@type":"WebSite","name":"([^"]+)"/)).toBe("Marc Antoni Mas");
+      expect(find(html, /<meta property="og:site_name" content="([^"]+)"/)).toBe("Marc Antoni Mas");
+    }
+  });
 });
