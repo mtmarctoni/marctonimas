@@ -6,7 +6,7 @@ import {
   privacyPolicyUpdated,
 } from "@/i18n/privacyPolicy";
 import Layout from "@/layouts/Layout.astro";
-import { MY_EMAIL, MY_WEB } from "@/utils/constants";
+import { MY_EMAIL } from "@/utils/constants";
 
 interface Props {
   lang?: "en" | "es";
@@ -14,14 +14,12 @@ interface Props {
 
 const { lang = "en" } = Astro.props;
 const policy = privacyPolicy[lang];
-const canonicalUrl = `${MY_WEB}${lang === "es" ? "/es" : ""}/privacy-policy`;
 ---
 
 <Layout
   title={`${policy.title} | Hermes Personal Assistant | Marc Toni Mas`}
   description={policy.description}
   lang={lang}
-  canonicalUrl={canonicalUrl}
 >
   <article class="policy mx-auto max-w-3xl px-5 pt-32 pb-16 sm:px-8 sm:pt-36 sm:pb-24" aria-labelledby="policy-title">
     <header class="border-b border-secondary/30 pb-8 sm:pb-10">

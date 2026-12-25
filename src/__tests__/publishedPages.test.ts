@@ -1,0 +1,52 @@
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { build } from "astro";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+
+const SITE = "https://marctonimas.com";
+
+// Reads the built site, not the source: a missing file or setting only shows up in the output.
+describe("published pages", () => {
+  let outDir: string;
+  let files: string[];
+  let paths: string[];
+
+  const read = (file: string) => readFileSync(join(outDir, file), "utf8");
+  const page = (path: string) => read(join(path, "index.html"));
+  const find = (text: string, pattern: RegExp) => text.match(pattern)?.[1];
+
+  beforeAll(async () => {
+    outDir = mkdtempSync(join(tmpdir(), "marctonimas-"));
+    await build({ outDir, logLevel: "error" });
+    files = readdirSync(outDir, { recursive: true, encoding: "utf8" });
+    paths = files
+      .filter((file) => file.endsWith("index.html"))
+      .map((file) => `/${file.slice(0, -"index.html".length)}`);
+  }, 60_000);
+
+  afterAll(() => rmSync(outDir, { recursive: true, force: true }));
+
+  it("give their own public address", () => {
+    expect(paths).toContain("/es/background/");
+    for (const path of paths) {
+      const html = page(path);
+      expect(find(html, /<link rel="canonical" href="([^"]+)"/)).toBe(`${SITE}${path}`);
+      expect(find(html, /<meta property="og:url" content="([^"]+)"/)).toBe(`${SITE}${path}`);
+    }
+  });
+
+  it("link to both languages at addresses that don't redirect", () => {
+    for (const path of paths) {
+      const english = path.replace(/^\/es\//, "/");
+      const links = [
+        ...page(path).matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g),
+      ];
+      expect(links.map(([, lang, href]) => [lang, href])).toEqual([
+        ["en", `${SITE}${english}`],
+        ["es", `${SITE}/es${english}`],
+        ["x-default", `${SITE}${english}`],
+      ]);
+    }
+  });
+});
