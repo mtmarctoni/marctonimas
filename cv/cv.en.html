@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Marc Toni Mas - CV - Full-Stack Engineer</title>
+    <meta name="author" content="Marc Toni Mas" />
+    <link rel="stylesheet" href="cv.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Marc Toni Mas</h1>
+      <p class="tagline">Full-Stack Engineer. Physicist by training.</p>
+      <p class="contact">
+        <span><a href="https://marctonimas.com">marctonimas.com</a></span>
+        <span><a href="https://www.linkedin.com/in/marctonimas/">linkedin.com/in/marctonimas</a></span>
+        <span><a href="https://github.com/mtmarctoni">github.com/mtmarctoni</a></span>
+        <span><a href="mailto:marctonimas@outlook.es">marctonimas@outlook.es</a></span>
+        <span>Palma de Mallorca, Spain</span>
+      </p>
+    </header>
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p>
+        I have written code for 13 years, in three fields: science, solar energy and the web.
+        Today I run a client’s production website end to end, and I back claims about speed and
+        accessibility with measurements. Earlier I headed a solar engineering department, and
+        before that I simulated molecules for physics research.
+      </p>
+    </section>
+
+    <section class="skills">
+      <h2>Skills</h2>
+      <dl>
+        <div>
+          <dt>Every day:</dt>
+          <dd>
+            TypeScript, React, Next.js, Node.js, Tailwind CSS, Storyblok (headless CMS), Sentry,
+            Vitest, GitHub Actions, pnpm, web performance, web accessibility, technical SEO, Content
+            Security Policy, AI coding agents (Claude Code, Codex, opencode)
+          </dd>
+        </div>
+        <div>
+          <dt>Also shipped with:</dt>
+          <dd>
+            Astro, Cloudflare Workers, Vercel, PostgreSQL, Playwright, Docker, Solidity, Foundry,
+            Chainlink, wagmi and viem
+          </dd>
+        </div>
+        <div>
+          <dt>Science and data:</dt>
+          <dd>
+            MATLAB, Maple, Fortran, C++, LabVIEW, molecular dynamics (NAMD, VMD), Power BI, Excel and
+            VBA, Power Automate
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="experience">
+      <h2>Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Full-Stack Engineer <span class="org">· MVST</span></h3>
+          <span class="when">Nov 2025 – Present</span>
+        </div>
+        <p class="where">Remote, based in Palma de Mallorca, Spain</p>
+        <p class="lead">
+          Main project: a multilingual Next.js website for an international intellectual-property
+          services firm. Joined in November 2025 as one of several developers. Since mid-2026 I
+          lead it on my own: I take the technical decisions and work directly with the client.
+        </p>
+        <ul>
+          <li>
+            Cut the JavaScript each page loads by about a quarter, and raised the home page
+            Lighthouse accessibility score from 84 to the mid-90s.
+          </li>
+          <li>
+            Brought Largest Contentful Paint on the slowest campaign page
+            <strong>from about 3.2 s to 1.25 s</strong> (lab tests).
+          </li>
+          <li>
+            Helped move the site from a legacy CMS to Next.js and the Storyblok headless CMS, then
+            owned the technical SEO after launch: canonical links, hreflang, redirects and
+            structured data.
+          </li>
+          <li>
+            Run the production side: Sentry error monitoring, retries when the CMS rate-limits
+            requests, a Content Security Policy for the third-party marketing scripts, a
+            keyboard-accessible cookie banner, deploy pipelines, and same-day checks on server
+            security advisories.
+          </li>
+          <li>
+            Second client project, a university’s travel-expense portal, in a team of about 8:
+            screen-reader and contrast fixes, a move to pnpm and faster lint tooling, and an email
+            outbox that retries failed sends.
+          </li>
+          <li>
+            Review my colleagues’ pull requests. My own changes go through my AI review agents
+            first.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Freelance Full-Stack Developer <span class="org">· Self-employed</span></h3>
+          <span class="when">Nov 2024 – Oct 2025</span>
+        </div>
+        <p class="where">Palma de Mallorca, Spain</p>
+        <ul>
+          <li>
+            Built and ran client websites in Next.js and TypeScript, from design to hosting, such
+            as perebarcelopsicologo.com.
+          </li>
+          <li>
+            Completed the University of Helsinki’s Full Stack Open courses (web, TypeScript,
+            containers).
+          </li>
+          <li>Built Ethereum apps with Solidity, Foundry and Chainlink, with Next.js front ends.</li>
+        </ul>
+      </article>
+
+      <article class="entry has-roles">
+        <div class="entry-head">
+          <h3>EFIWATT <span class="org">· solar energy company</span></h3>
+          <span class="when">Feb 2021 – Nov 2024</span>
+        </div>
+        <div class="role">
+          <div class="entry-head">
+            <h4>Director of Solar Engineering and Innovation</h4>
+            <span class="when">Jan 2022 – Nov 2024</span>
+          </div>
+          <p class="where">Palma de Mallorca, Spain</p>
+          <p class="lead">
+            Led the technical department, a team of 3 to 4 technicians, and wrote the software it
+            worked with.
+          </p>
+          <ul>
+            <li>
+              Built and kept improving the solar design and savings-study software. A study that
+              took 1 to 2 hours by hand <strong>took about 5 minutes with it</strong>, and had
+              fewer errors.
+            </li>
+            <li>
+              Built data pipelines and Power BI reports on production and consumption data for
+              more than 200 solar projects. The reports also caught faulty installations.
+            </li>
+            <li>
+              Automated recurring work with JavaScript, VBA and Power Automate. The tools I wrote
+              were self-hosted, so the company paid no subscription for them.
+            </li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="entry-head">
+            <h4>Renewable Energy Project Manager</h4>
+            <span class="when">Feb 2021 – Jan 2022</span>
+          </div>
+          <p class="where">Marratxí, Spain</p>
+          <ul>
+            <li>
+              Designed residential and commercial solar installations, with their budgets and
+              technical documents.
+            </li>
+            <li>
+              Wrote my own savings-study software in Excel and VBA, because the manual studies
+              were slow. That software and my other automations earned me the promotion to
+              Director within a year.
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Undergraduate Researcher <span class="org">· ICMAB-CSIC</span></h3>
+          <span class="when">Sep 2017 – Jul 2018</span>
+        </div>
+        <p class="where">Institute of Materials Science of Barcelona, Theory and Simulation Group</p>
+        <ul>
+          <li>
+            Programmed and ran molecular dynamics simulations (NAMD, VMD) of prebiotic molecules,
+            to study the origin of life. The work became my physics final project. From January to
+            June 2018 I did it remotely from Vienna.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Undergraduate Researcher <span class="org">· ICFO</span></h3>
+          <span class="when">Jun 2016 – Oct 2016</span>
+        </div>
+        <p class="where">The Institute of Photonic Sciences, Barcelona</p>
+        <ul>
+          <li>
+            Wrote LabVIEW programs that read the signal of femtosecond laser pulses and turned it
+            into data the group could analyse.
+          </li>
+          <li>
+            Studied phase-change materials with pump-probe experiments. This led to my nanoscience
+            final project on ultrafast pulse characterisation.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="projects">
+      <h2>Projects</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>AI code review and workflow agents</h3>
+          <span class="when">Apr 2026 – Present</span>
+        </div>
+        <p>
+          My own agents for Claude Code, opencode and Codex. Several AI reviewers get different
+          inputs on purpose: one sees only the code change, others check what it could break and
+          whether the tests protect it. A last agent tries to prove each finding wrong. I read the
+          result and post only the comments I agree with. Other agents draft my daily notes and
+          time reports from git and pull requests. Private repository.
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>
+            <a class="link" href="https://perebarcelopsicologo.com">perebarcelopsicologo.com</a>
+          </h3>
+          <span class="when">Jan 2025 – Present</span>
+        </div>
+        <p>
+          A psychologist’s website that I built and still look after. Next.js, TypeScript and
+          Tailwind CSS on Vercel, with tests and CI from the start, including a CodeQL scan and an
+          SEO check. In 2026 I moved it off a headless WordPress backend. Lighthouse:
+          accessibility, best practices and SEO at 100.
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>
+            <a class="link" href="https://foundry-lottery.vercel.app">foundry-lottery</a>
+          </h3>
+          <span class="when">Mar 2025</span>
+        </div>
+        <p>
+          A lottery on Ethereum. Solidity contracts with Chainlink VRF for fair randomness, tested
+          and deployed with Foundry. Next.js front end with wagmi and viem.
+        </p>
+      </article>
+    </section>
+
+    <section class="education compact">
+      <h2>Education</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>
+            Master’s degree, Renewable Energy and Energy Efficiency
+            <span class="org">· UNIBA, Barcelona</span>
+          </h3>
+          <span class="when">2018 – 2019</span>
+        </div>
+        <p>Thesis: hydrogen as an energy vector.</p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Bachelor’s degree, Physics <span class="org">· Universitat Autònoma de Barcelona</span></h3>
+          <span class="when">2015 – 2019</span>
+        </div>
+        <p>
+          Final project: the origin of life from prebiotic physics, with molecular dynamics
+          simulations.
+        </p>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Erasmus exchange, Physics <span class="org">· University of Vienna</span></h3>
+          <span class="when">Jan 2018 – Jun 2018</span>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>
+            Bachelor’s degree, Nanoscience and Nanotechnology
+            <span class="org">· Universitat Autònoma de Barcelona</span>
+          </h3>
+          <span class="when">2013 – 2017</span>
+        </div>
+        <p>Final project: characterisation of ultrafast laser pulses.</p>
+      </article>
+    </section>
+
+    <section class="certificates compact">
+      <h2>Certificates</h2>
+      <ul>
+        <li>
+          Full Stack Open, University of Helsinki:
+          <a class="link" href="https://studies.cs.helsinki.fi/stats/api/certificate/fullstackopen/en/b12b892e882f11923d0f088f7f38f426">Deep Dive into Modern Web Development</a>
+          (Dec 2024),
+          <a class="link" href="https://studies.cs.helsinki.fi/stats/api/certificate/fs-typescript/en/be849d834d170356fdb75d0f1637155f">TypeScript</a>
+          (Jan 2025), Containers (Mar 2025)
+        </li>
+        <li>
+          <a class="link" href="https://www.udemy.com/certificate/UC-dbc3d5e0-960b-414b-b6ea-2ecbc3f8829d/">Ethereum and Solidity: The Complete Developer’s Guide</a>,
+          Udemy, Apr 2025
+        </li>
+        <li>Becoming a Hyperledger Aries Developer (LFS173x), The Linux Foundation, Jun 2025</li>
+      </ul>
+    </section>
+
+    <section class="languages">
+      <h2>Languages</h2>
+      <p>
+        Catalan (native), Spanish (native), English (professional working proficiency), German
+        (elementary)
+      </p>
+    </section>
+  </body>
+</html>
