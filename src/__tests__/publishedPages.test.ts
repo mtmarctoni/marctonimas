@@ -92,6 +92,23 @@ describe("published pages", () => {
     }
   });
 
+  it("don't load ethers before the visitor connects a wallet", () => {
+    const usesEthers = (file: string) => read(file).includes("could not coalesce error");
+    expect(files.filter((file) => file.endsWith(".js")).some(usesEthers)).toBe(true);
+
+    for (const path of ["/", "/es/"]) {
+      const scripts = new Set(page(path).match(/(?<=(?:src|href)="\/)_astro\/[^"]+\.js/g));
+      expect(scripts.size).toBeGreaterThan(0);
+      // A Set also visits what is added during the loop, so this follows imports of imports.
+      for (const script of scripts) {
+        expect(usesEthers(script)).toBe(false);
+        for (const [, name] of read(script).matchAll(/(?:from|import)\s*["'`]\.\/([^"'`]+)/g)) {
+          scripts.add(`_astro/${name}`);
+        }
+      }
+    }
+  });
+
   it("share an image that exists", () => {
     for (const path of paths) {
       const html = page(path);

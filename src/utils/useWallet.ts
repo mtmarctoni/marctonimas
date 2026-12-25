@@ -1,5 +1,4 @@
-import type { Network } from "ethers";
-import { BrowserProvider, formatEther } from "ethers";
+import type { BrowserProvider, Network } from "ethers";
 
 import networksJson from "@/lib/networks.json";
 
@@ -13,7 +12,7 @@ interface NetworkMetadata {
 
 const Networks = networksJson as Record<string, NetworkMetadata>;
 
-export interface NetworkInfo {
+interface NetworkInfo {
   chainId: string;
   chainName: string;
   tokenName: string;
@@ -66,8 +65,10 @@ export const subscribeWallet = (listener: () => void): (() => void) => {
 };
 
 let provider: BrowserProvider | null = null;
-let network: Network | null = null;
 let listenersAttached = false;
+// Counts account changes, network changes and disconnects. A setup that started before the latest
+// one is out of date: its result and its error are ignored.
+let walletChanges = 0;
 
 const getNetworkInfo = (chain: Network): NetworkInfo => {
   const meta = Networks[String(chain.chainId)];
@@ -79,56 +80,60 @@ const getNetworkInfo = (chain: Network): NetworkInfo => {
   };
 };
 
-const updateBalance = async (): Promise<void> => {
-  if (!provider) return;
-  const balanceWei = await provider.getBalance(state.account);
-  state.balance = formatEther(balanceWei);
-};
-
 const handleAccountsChanged = async (accounts: unknown): Promise<void> => {
-  const addressList = accounts as string[];
-  if (addressList.length === 0) {
+  if ((accounts as string[]).length === 0) {
     await disconnectWallet();
   } else {
-    state.account = addressList[0] ?? "";
-    await updateBalance();
-    emit();
+    await refreshWallet();
   }
 };
 
-const handleChainChanged = async (): Promise<void> => {
-  await setupProvider();
-  await updateBalance();
+const refreshWallet = async (): Promise<void> => {
+  walletChanges++;
+  try {
+    await setupProvider();
+  } catch (error) {
+    console.error("Error refreshing wallet:", error);
+    await disconnectWallet();
+  }
 };
 
 const attachListeners = (): void => {
   if (listenersAttached || !window.ethereum) return;
   window.ethereum.on("accountsChanged", handleAccountsChanged);
-  window.ethereum.on("chainChanged", handleChainChanged);
+  window.ethereum.on("chainChanged", refreshWallet);
   listenersAttached = true;
 };
 
 const detachListeners = (): void => {
   if (!listenersAttached || !window.ethereum) return;
   window.ethereum.removeListener("accountsChanged", handleAccountsChanged);
-  window.ethereum.removeListener("chainChanged", handleChainChanged);
+  window.ethereum.removeListener("chainChanged", refreshWallet);
   listenersAttached = false;
 };
 
 const setupProvider = async (): Promise<void> => {
   if (!window.ethereum) return;
-  const newProvider = new BrowserProvider(window.ethereum);
-  const accounts = (await newProvider.send("eth_requestAccounts", [])) as string[];
-  state.account = accounts[0] ?? "";
-  state.isConnected = true;
+  const changesAtStart = walletChanges;
+  try {
+    // Loaded here so that visitors who never connect a wallet don't download ethers.
+    const { BrowserProvider, formatEther } = await import("ethers");
+    const newProvider = new BrowserProvider(window.ethereum);
+    const accounts = (await newProvider.send("eth_requestAccounts", [])) as string[];
+    const account = accounts[0] ?? "";
+    const network = await newProvider.getNetwork();
+    const balance = formatEther(await newProvider.getBalance(account));
+    if (changesAtStart !== walletChanges) return;
 
-  network = await newProvider.getNetwork();
-  state.networkInfo = getNetworkInfo(network);
-
-  const balanceWei = await newProvider.getBalance(state.account);
-  state.balance = formatEther(balanceWei);
-
-  provider = newProvider;
+    provider = newProvider;
+    state.isConnected = true;
+    state.account = account;
+    state.networkInfo = getNetworkInfo(network);
+    state.balance = balance;
+  } catch (error) {
+    if (changesAtStart !== walletChanges) return;
+    throw error;
+  }
   attachListeners();
   emit();
 };
@@ -150,6 +155,7 @@ export const connectWallet = async (): Promise<boolean> => {
 };
 
 export const disconnectWallet = async (): Promise<void> => {
+  walletChanges++;
   detachListeners();
   try {
     await provider?.destroy();
@@ -157,7 +163,6 @@ export const disconnectWallet = async (): Promise<void> => {
     console.error("Error destroying provider:", error);
   }
   provider = null;
-  network = null;
   state.isConnected = false;
   state.account = "";
   state.networkInfo = null;
