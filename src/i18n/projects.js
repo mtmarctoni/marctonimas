@@ -1,3 +1,14 @@
+import aiOrderProcessorImage from "@/assets/projects/ai-order-processor.png";
+import cryptoCasinoImage from "@/assets/projects/cryptocasino.png";
+import finanzappImage from "@/assets/projects/finanzapp.png";
+import fundMeImage from "@/assets/projects/fundme.png";
+import handballImage from "@/assets/projects/handball.png";
+import learnDailyWordImage from "@/assets/projects/learndailyword.png";
+import livePaletteAiImage from "@/assets/projects/livepaletteai.png";
+import pereBarceloImage from "@/assets/projects/perebarcelo.png";
+import webScrapingImage from "@/assets/projects/webscraping.png";
+import zanoMonitorImage from "@/assets/projects/zanomonitor.png";
+
 export const projectSection = {
   en: {
     title: "My Projects",
@@ -9,7 +20,7 @@ export const projectSection = {
         title: "Personal Finance Tracker",
         description:
           "A comprehensive personal finance management application. Tracking income, expenses, and investments in one place with powerful analytics and reporting features.",
-        image: "/media/projects/finanzapp-main.png",
+        image: finanzappImage,
         tags: ["Nextjs", "API", "Tailwind", "Vercel", "PostgreSQL", "NeonDB"],
         demoUrl: "https://finanzapp-unicap.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/finanzapp",
@@ -20,7 +31,7 @@ export const projectSection = {
         title: "Live Palette AI",
         description:
           "A smart color palette generator powered by AI, enabling users to create, edit, and manage beautiful palettes in real time. Features intuitive UI, responsive design, and seamless palette export.",
-        image: "/media/projects/livepaletteai-main.png",
+        image: livePaletteAiImage,
         tags: ["TypeScript", "Next.js", "Tailwind CSS", "AI", "Supabase", "Vercel"],
         demoUrl: "https://live-palette-ai.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/live-palette-ai",
@@ -30,7 +41,6 @@ export const projectSection = {
       {
         title: "Decentralize Lottery App",
         description: "A lottery app on the ethereum blockchain using Chainlink as oracle",
-        image: "",
         tags: ["Nextjs", "Typescript", "Solidity", "Foundry", "Tailwind", "Vercel"],
         demoUrl: "https://foundry-lottery.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/foundry-lottery",
@@ -41,7 +51,7 @@ export const projectSection = {
         title: "Handball Training App",
         description:
           "A personal trainer app focused on handball off-season conditioning, strength, power, agility, and endurance training.",
-        image: "/media/projects/handball-main.png",
+        image: handballImage,
         tags: ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "NeonDB", "Tailwind CSS"],
         demoUrl: "https://workout-plan-sage.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/workout-plan",
@@ -52,7 +62,7 @@ export const projectSection = {
         title: "Learn Daily Word",
         description:
           "Daily English vocabulary app for friends. Generates a new word each day with definition, phonetics, Spanish translation, examples, and audio using a Hugging Face LLM. Features history, interactive review, and optimized for shared mobile/web use.",
-        image: "/media/projects/learndailyword-main.png",
+        image: learnDailyWordImage,
         tags: ["TypeScript", "Next.js", "Supabase", "Tailwind CSS", "AI", "Vercel"],
         demoUrl: "https://v0-english-learning-app-nine-psi.vercel.app",
         codeUrl: "https://github.com/mtmarctoni/learn-daily-word",
@@ -63,7 +73,7 @@ export const projectSection = {
         title: "AI Order Processor",
         description:
           "An AI-powered web app that automates extraction and transformation of order data from any file format (PDF, Excel, images, etc.) into ready-to-upload documents using custom templates.",
-        image: "/media/projects/ai-order-processor-main.png",
+        image: aiOrderProcessorImage,
         tags: [
           "Typescript",
           "React",
@@ -84,7 +94,7 @@ export const projectSection = {
         title: "Psychology Website",
         description:
           "Comprehensive and responsive website for a psychology practice, PereBarceloPsicologo.",
-        image: "/media/projects/perebarcelo-main.png",
+        image: pereBarceloImage,
         tags: ["Nextjs", "Typescrip", "Tailwind", "Headless WP", "Vercel"],
         demoUrl: "https://app.perebarcelopsicologo.com",
         codeUrl: "https://github.com/mtmarctoni/perebarcelopsicologo",
@@ -114,7 +124,7 @@ export const projectSection = {
         title: "Zano Monitor",
         description:
           "A monitoring dashboard for tracking Zano blockchain activity, node status, development activity and social activity. Designed for real-time visibility of network operations.",
-        image: "/media/projects/zanomonitor-main.png",
+        image: zanoMonitorImage,
         tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
         demoUrl: "https://zano-monitor.vercel.app",
         codeUrl: "https://github.com/mtmarctoni/zano-monitor",
@@ -125,7 +135,7 @@ export const projectSection = {
         title: "Crypto Casino Landing Page",
         description:
           "A modern crypto casino landing page featuring wallet integration, multiple gambling games, and responsive design.",
-        image: "/media/projects/cryptocasino-main.png",
+        image: cryptoCasinoImage,
         tags: ["TypeScript", "Next.js", "Wagmi", "Tailwind CSS", "Vercel"],
         demoUrl: "https://crypto-casino-landing.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/crypto-casino-landing",
@@ -136,7 +146,7 @@ export const projectSection = {
         title: "Web3 Fund Me",
         description:
           "Basic Fund Me web3 app using foundry for testing and deploy the smart contract on local network.",
-        image: "/media/projects/fundme-main.png",
+        image: fundMeImage,
         tags: ["Solidity", "React", "Ethers.js", "Metamask", "Foundry", "Tailwind"],
         demoUrl: "",
         codeUrl: "https://github.com/mtmarctoni/foundry-fundme",
@@ -147,7 +157,7 @@ export const projectSection = {
         title: "Web Scraping BOIB",
         description:
           "A robust web scraping application designed to extract and process data from the BOIB (Butlletí Oficial de les Illes Balears) website.",
-        image: "/media/projects/webscraping-main.png",
+        image: webScrapingImage,
         tags: ["node.js", "Typescript", "cheerio", "axios", "nodemailer"],
         demoUrl: "",
         codeUrl: "https://github.com/mtmarctoni/webscrapingboib",
@@ -167,7 +177,7 @@ export const projectSection = {
         title: "Gestor de Finanzas Personales",
         description:
           "Una aplicación integral para la gestión de finanzas personales. Permite el seguimiento de ingresos, gastos e inversiones en un solo lugar, con potentes funciones de análisis y generación de informes.",
-        image: "/media/projects/finanzapp-main.png",
+        image: finanzappImage,
         tags: ["Nextjs", "API", "Tailwind", "Vercel", "PostgreSQL", "NeonDB"],
         demoUrl: "https://finanzapp-unicap.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/finanzapp",
@@ -178,7 +188,7 @@ export const projectSection = {
         title: "Aplicación de Entrenamiento de Balonmano",
         description:
           "Aplicación de entrenador personal centrada en la preparación fuera de temporada de balonmano: fuerza, potencia, agilidad y resistencia.",
-        image: "/media/projects/handball-main.png",
+        image: handballImage,
         tags: ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "NeonDB", "Tailwind CSS"],
         demoUrl: "https://workout-plan-sage.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/workout-plan",
@@ -189,7 +199,7 @@ export const projectSection = {
         title: "Web3 Finánciame",
         description:
           "Aplicación web3 básica de Fund Me que utiliza Foundry para probar e implementar el contrato inteligente en red local.",
-        image: "/media/projects/fundme-main.png",
+        image: fundMeImage,
         tags: ["Solidity", "React", "Ethers.js", "Metamask", "Foundry", "Tailwind"],
         demoUrl: "",
         codeUrl: "https://github.com/mtmarctoni/foundry-fundme",
@@ -200,7 +210,7 @@ export const projectSection = {
         title: "Sitio Web de Psicología",
         description:
           "Sitio web completo y adaptable para la consulta de psicología PereBarceloPsicologo.",
-        image: "/media/projects/perebarcelo-main.png",
+        image: pereBarceloImage,
         tags: ["Nextjs", "Typescrip", "Tailwind", "Headless WP", "Vercel"],
         demoUrl: "https://app.perebarcelopsicologo.com",
         codeUrl: "https://github.com/mtmarctoni/perebarcelopsicologo",
@@ -211,7 +221,6 @@ export const projectSection = {
         title: "Aplicación de Lotería Descentralizada",
         description:
           "Aplicación de lotería en la blockchain de Ethereum utilizando Chainlink como oráculo.",
-        image: "",
         tags: ["Nextjs", "Typescript", "Solidity", "Foundry", "Tailwind", "Vercel"],
         demoUrl: "https://foundry-lottery.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/foundry-lottery",
@@ -222,7 +231,7 @@ export const projectSection = {
         title: "Procesador de Pedidos con IA",
         description:
           "Aplicación web impulsada por IA que automatiza la extracción y transformación de datos de pedidos desde cualquier formato de archivo (PDF, Excel, imágenes, etc.) a documentos listos para subir mediante plantillas personalizadas.",
-        image: "/media/projects/ai-order-processor-main.png",
+        image: aiOrderProcessorImage,
         tags: [
           "Typescript",
           "React",
@@ -243,7 +252,7 @@ export const projectSection = {
         title: "Aprende Palabra Diaria",
         description:
           "Aplicación diaria de vocabulario en inglés para amigos. Genera una nueva palabra cada día con definición, fonética, traducción al español, ejemplos y audio usando un modelo LLM de Hugging Face. Incluye historial, repaso interactivo y está optimizada para uso compartido en móvil/web.",
-        image: "/media/projects/learndailyword-main.png",
+        image: learnDailyWordImage,
         tags: ["TypeScript", "Next.js", "Supabase", "Tailwind CSS", "AI", "Vercel"],
         demoUrl: "https://v0-english-learning-app-nine-psi.vercel.app",
         codeUrl: "https://github.com/mtmarctoni/learn-daily-word",
@@ -254,7 +263,7 @@ export const projectSection = {
         title: "Monitor de Zano",
         description:
           "Panel de control para monitorizar la actividad de la blockchain Zano, estado de nodos, actividad de desarrollo y actividad social. Diseñado para visibilidad en tiempo real de las operaciones de la red.",
-        image: "/media/projects/zanomonitor-main.png",
+        image: zanoMonitorImage,
         tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
         demoUrl: "https://zano-monitor.vercel.app",
         codeUrl: "https://github.com/mtmarctoni/zano-monitor",
@@ -265,7 +274,7 @@ export const projectSection = {
         title: "Landing Page de Casino Cripto",
         description:
           "Landing page moderna para casino cripto con integración de wallet, varios juegos de azar y diseño responsivo.",
-        image: "/media/projects/cryptocasino-main.png",
+        image: cryptoCasinoImage,
         tags: ["TypeScript", "Next.js", "Wagmi", "Tailwind CSS", "Vercel"],
         demoUrl: "https://crypto-casino-landing.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/crypto-casino-landing",
@@ -276,7 +285,6 @@ export const projectSection = {
         title: "Live Palette IA",
         description:
           "Generador inteligente de paletas de colores impulsado por IA, permite crear, editar y gestionar paletas en tiempo real. Incluye UI intuitiva, diseño responsivo y exportación de paletas.",
-        image: "",
         tags: ["TypeScript", "Next.js", "Tailwind CSS", "AI", "Supabase", "Vercel"],
         demoUrl: "https://live-palette-ai.vercel.app/",
         codeUrl: "https://github.com/mtmarctoni/live-palette-ai",
@@ -287,7 +295,7 @@ export const projectSection = {
         title: "Web Scraping BOIB",
         description:
           "Aplicación robusta de web scraping diseñada para extraer y procesar datos del BOIB (Butlletí Oficial de les Illes Balears).",
-        image: "/media/projects/webscraping-main.png",
+        image: webScrapingImage,
         tags: ["node.js", "Typescript", "cheerio", "axios", "nodemailer"],
         demoUrl: "",
         codeUrl: "https://github.com/mtmarctoni/webscrapingboib",
