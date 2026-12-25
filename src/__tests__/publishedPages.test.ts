@@ -44,6 +44,40 @@ describe("published pages", () => {
     }
   });
 
+  // Browsers block what the policy doesn't name. `astro dev` has no policy, so it can't show this.
+  describe("have a content security policy that", () => {
+    const readPolicy = (path: string) => {
+      const html = page(path);
+      const pattern = /<meta http-equiv="content-security-policy" content="([^"]+)">(.*)/s;
+      // Browsers check only what comes after the policy.
+      const [, policy = "", checked = html] = html.match(pattern) ?? [];
+      return { policy, checked };
+    };
+
+    it("allows the scripts of the build and no others", async () => {
+      for (const path of paths) {
+        const { policy, checked } = readPolicy(path);
+        expect(policy).toMatch(/script-src 'self'( 'sha256-[^']+')+;/);
+        const inlineScripts = /<script(?![^>]*(?: src=|ld\+json))[^>]*>(.+?)<\/script>/gs;
+        for (const [, script = ""] of checked.matchAll(inlineScripts)) {
+          const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(script));
+          expect(policy).toContain(`sha256-${Buffer.from(digest).toString("base64")}`);
+        }
+      }
+    });
+
+    it("allows every other site that pictures come from", () => {
+      const otherSites = /(?<=<img[^>]* src(?:set)?="|url\()https?:\/\/[^/"]+/g;
+      expect(page("/background/")).toMatch(otherSites);
+      for (const path of paths) {
+        const { policy, checked } = readPolicy(path);
+        for (const site of checked.match(otherSites) ?? []) {
+          expect(policy).toMatch(new RegExp(`img-src [^;]*${site}`));
+        }
+      }
+    });
+  });
+
   it("link to both languages at addresses that don't redirect", () => {
     for (const path of paths) {
       const english = path.replace(/^\/es\//, "/");
