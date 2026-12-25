@@ -17,7 +17,7 @@ export const translations = {
 
     "person.name": MY_NAME_LOGO,
     "person.url": MY_WEB,
-    "person.jobTitle": "Full Stack Developer & Blockchain Enthusiast",
+    "person.jobTitle": "Full-Stack Engineer",
     "person.sameAs.linkedin": `https://www.linkedin.com/in/${MY_LINKEDIN}/`,
     "person.sameAs.github": `https://github.com/${MY_GITHUB}`,
 
@@ -113,24 +113,17 @@ export const translations = {
       },
       { text: " and feature augmentation." },
     ],
-    "about.looking_for_title": "What I'm Looking For",
+    "about.looking_for_title": "What I Work On Now",
     "about.looking_for_description": [
-      { text: "I am looking forward to joining an " },
-      { text: "innovative team", className: "font-semibold text-secondary" },
-      { text: " that develops projects that harness the power of " },
-      { text: "AI, Web3,", className: "font-semibold text-secondary" },
-      { text: " and " },
-      { text: "blockchain", className: "font-semibold text-secondary" },
+      { text: "At MVST I run a " },
+      { text: "multilingual Next.js website", className: "font-semibold text-secondary" },
       {
-        text: ". I'm seeking an open culture that allows me to ",
+        text: " for an international intellectual-property services firm: its performance, its accessibility and the production side. Next to it I build my own ",
       },
-      {
-        text: "collaborate, learn,",
-        className: "font-semibold text-secondary",
-      },
-      { text: " and " },
-      { text: "work", className: "font-semibold text-secondary" },
-      { text: " towards providing next-generation digital solutions." },
+      { text: "AI review agents", className: "font-semibold text-secondary" },
+      { text: ", which check my code before a person reads it. " },
+      { text: "Ethereum", className: "font-semibold text-secondary" },
+      { text: " is my playground, with Solidity and Foundry." },
     ],
     "about.learn_more_background": [
       { text: "Learn more about my " },
@@ -167,7 +160,7 @@ export const translations = {
     "background.title": "Professional Background",
     "background.pageTitle": "My Professional Background & Journey",
     "background.pageDescription":
-      "Explore the professional background, work experience, and education of Marc Toni Mas, a Full Stack Developer & Blockchain Enthusiast.",
+      "Explore the professional background, work experience and education of Marc Toni Mas, a full-stack engineer and physicist by training.",
 
     // Certifications
 
@@ -211,7 +204,7 @@ export const translations = {
 
     "person.name": MY_NAME_LOGO,
     "person.url": `${MY_WEB}/es`,
-    "person.jobTitle": "Desarrollador Full Stack y Entusiasta de Blockchain",
+    "person.jobTitle": "Ingeniero Full-Stack",
     "person.sameAs.linkedin": `https://www.linkedin.com/in/${MY_LINKEDIN}/`,
     "person.sameAs.github": `https://github.com/${MY_GITHUB}`,
 
@@ -320,34 +313,17 @@ export const translations = {
       },
       { text: "." },
     ],
-    "about.looking_for_title": "Qué busco",
+    "about.looking_for_title": "En qué trabajo ahora",
     "about.looking_for_description": [
-      { text: "Estoy deseando unirme a un " },
+      { text: "En MVST llevo una " },
+      { text: "web multilingüe en Next.js", className: "font-semibold text-secondary" },
       {
-        text: "equipo innovador",
-        className: "font-semibold text-secondary",
+        text: " para una empresa internacional de servicios de propiedad intelectual: su rendimiento, su accesibilidad y la parte de producción. Además, he creado mis propios ",
       },
-      { text: " que desarrolle proyectos que aprovechen el potencial de la " },
-      {
-        text: "IA, Web3",
-        className: "font-semibold text-secondary",
-      },
-      { text: " y la " },
-      {
-        text: "blockchain",
-        className: "font-semibold text-secondary",
-      },
-      { text: ". Busco una cultura abierta que me permita " },
-      {
-        text: "colaborar, aprender",
-        className: "font-semibold text-secondary",
-      },
-      { text: " y " },
-      {
-        text: "trabajar",
-        className: "font-semibold text-secondary",
-      },
-      { text: " para ofrecer soluciones digitales de próxima generación." },
+      { text: "agentes de revisión con IA", className: "font-semibold text-secondary" },
+      { text: ", que revisan mi código antes de que lo lea una persona. " },
+      { text: "Ethereum", className: "font-semibold text-secondary" },
+      { text: " es mi campo de pruebas, con Solidity y Foundry." },
     ],
     "about.learn_more_background": [
       { text: "Conoce más sobre mi " },
@@ -384,7 +360,7 @@ export const translations = {
     "background.title": "Experiencia Profesional",
     "background.pageTitle": "Mi Trayectoria y Experiencia Profesional",
     "background.pageDescription":
-      "Explora la trayectoria profesional, experiencia laboral y educación de Marc Toni Mas, Desarrollador Full Stack y Entusiasta de Blockchain.",
+      "Explora la trayectoria profesional, la experiencia laboral y la formación de Marc Toni Mas, ingeniero full-stack y físico de formación.",
 
     // Certificados
 
@@ -392,7 +368,7 @@ export const translations = {
     "contact.title": "Contacto",
     "contact.get_in_touch": "Hablemos",
     "contact.invite":
-      "Siempre es emocionante conectar con otros profesionales y discutir posibles colaboraciones. Si tienes preguntas, ideas o simplemente quieres charlar, me encantaría saber de ti. ¡Empecemos y a ver hasta dónde llegamos!",
+      "Si tienes preguntas, ideas o simplemente quieres charlar, me encantaría saber de ti. ¡Empecemos y a ver hasta dónde llegamos!",
     "contact.quote":
       "Para ofrecer un servicio genuino, hay que agregar algo que no se compra ni se mide con dinero, y eso es sinceridad e integridad.",
     "contact.description":
