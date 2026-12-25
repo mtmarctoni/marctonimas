@@ -55,20 +55,24 @@ Welcome to my professional portfolio website! This modern, performant, and acces
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/your-username/marctonimas.git
    cd marctonimas
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    ```
 
 3. Start the development server:
+
    ```bash
    npm run dev
    ```
+
    The site will be available at `http://localhost:4321`
 
 ### Build for Production
@@ -84,6 +88,7 @@ This will generate static files in the `dist/` directory.
 ## 🧪 Testing
 
 Run the linter:
+
 ```bash
 npm run lint
 ```
