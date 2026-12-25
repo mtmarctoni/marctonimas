@@ -2,6 +2,7 @@
   "ci": {
     "collect": {
       "staticDistDir": "./dist",
+      "staticDirFileDiscoveryDepth": 10,
       "maxAutodiscoverUrls": 0,
       "autodiscoverUrlBlocklist": ["/404.html"],
       "numberOfRuns": 1
