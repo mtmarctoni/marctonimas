@@ -82,4 +82,17 @@ describe("published pages", () => {
       expect(find(html, /<meta property="og:site_name" content="([^"]+)"/)).toBe("Marc Antoni Mas");
     }
   });
+
+  // The host sends 404.html for every unknown address. Without it, visitors get the home page.
+  it("include a not-found page in both languages, without an address of its own", () => {
+    expect(files).toContain("404.html");
+    const html = read("404.html");
+    const main = find(html, /<main[^>]*>(.+)<\/main>/s);
+    expect(main).toContain("Page not found");
+    expect(main).toContain('href="/"');
+    expect(main).toContain("Página no encontrada");
+    expect(main).toContain('href="/es/"');
+    expect(html).toContain('<meta name="robots" content="noindex"');
+    expect(html).not.toMatch(/rel="canonical"|hreflang=|property="og:url"/);
+  });
 });
