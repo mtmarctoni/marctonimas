@@ -1,0 +1,5 @@
+# Rules for Cloudflare Pages. The other rules for browsers are in astro.config.mjs (security.csp).
+/*
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Frame-Options: DENY
+  Strict-Transport-Security: max-age=31536000
