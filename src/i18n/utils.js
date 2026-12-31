@@ -143,9 +143,6 @@ export const translations = {
     "skills.backend_title": "Backend",
     "skills.tools_title": "Tools & Infrastructure",
     "skills.all": "All",
-    "skills.advanced_title": "Advanced",
-    "skills.intermediate_title": "Intermediate",
-    "skills.basic_title": "Basic",
 
     // Projects
     "projects.all_title": "All",
@@ -343,9 +340,6 @@ export const translations = {
     "skills.backend_title": "Backend",
     "skills.tools_title": "Herramientas & Infraestructura",
     "skills.all": "Todas",
-    "skills.advanced_title": "Avanzado",
-    "skills.intermediate_title": "Intermedio",
-    "skills.basic_title": "Básico",
 
     // Projects
     "projects.all_title": "Todos",
