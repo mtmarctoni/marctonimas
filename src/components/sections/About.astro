@@ -26,11 +26,6 @@ const keyAttributes = [
     className: "border-secondary/30 text-secondary",
   },
   {
-    icon: "🚀",
-    label: t("about.attribute.innovator"),
-    className: "bg-primary/10 border-primary/30 text-primary",
-  },
-  {
     icon: "🌐",
     label: t("about.attribute.web3"),
     className: "bg-accent/10 border-accent/30 text-accent",
@@ -108,7 +103,7 @@ const keyAttributes = [
               <a
                 href={t("site.cvLink")}
                 target="_blank"
-                download={`CV_MarcAntoniMas_${lang.toUpperCase()}`}
+                download={`CV_MarcToniMas_${lang.toUpperCase()}`}
                 class="flex-1 md:hover:scale-111 hover:scale-108 hover:text-white hover:bg-secondary/40 text-secondary text-sm font-medium py-2 px-3 rounded transition-all duration-300 text-center"
               >
                 {t("about.download_CV")}
@@ -135,76 +130,40 @@ const keyAttributes = [
            class="text-fg text-lg leading-relaxed"><RichText segments={t("about.short_bio") as RichSegment[]} /></p>
         <p class="text-fg text-lg leading-relaxed mt-4"  ><RichText segments={t("about.learn_more_background") as RichSegment[]} /></p>
 
-        <!-- Interactive skill cards -->
+        <!-- What I do and what I work on now -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-4">
           <!-- What I Do Card -->
           <div
-            class="card-container cursor-pointer group bg-bg-secondary/80 backdrop-blur-sm rounded-xl p-6 border border-primary/10 hover:border-primary/30 transition-all ease-in duration-300 hover:shadow-lg hover:shadow-primary/5 hover:-translate-y-1"
+            class="bg-bg-secondary/80 backdrop-blur-sm rounded-xl p-6 border border-primary/10 text-left"
           >
           <NoiseTexture 
           opacity={20} 
           className="z-0 rounded-xl"
           backgroundOpacity={25}
         />
-            <div class="flex items-center mb-2 justify-between">
-              <div class="flex items-center">
-                <BulbIcon
-                  class="w-10 h-10 rounded-full flex items-center justify-center text-secondary text-xl mr-2 group-what-i-do-hover:scale-110 transition-transform duration-300"
-                />
-                <h3 class="text-lg font-bold">{t("about.what_i_do_title")}</h3>
-              </div>
-              <span
-                class="expand-icon text-secondary transition-transform duration-300"
-                >▼</span
-              >
+            <div class="flex items-center mb-2">
+              <BulbIcon class="w-10 h-10 text-secondary mr-2" />
+              <h3 class="text-lg font-bold">{t("about.what_i_do_title")}</h3>
             </div>
-            <div
-              data-expanded="false"
-              class="card-description h-0 group-hover:h-35 duration-500 overflow-hidden"
-            >
-              <p  class="text-fg-alt text-sm group-hover:opacity-100 text-justify transition-all duration-300 delay-300"><RichText segments={t("about.what_i_do_description") as RichSegment[]} /></p>
-            </div>
+            <p class="text-fg-alt"><RichText segments={t("about.what_i_do_description") as RichSegment[]} /></p>
           </div>
 
           <!-- Looking For Card -->
           <div
-            class="card-container cursor-pointer group bg-bg-secondary/80 backdrop-blur-sm rounded-xl p-6 border border-secondary/10 hover:border-primary/30 transition-all ease-in duration-300 hover:shadow-lg hover:shadow-secondary/5 hover:-translate-y-1"
+            class="bg-bg-secondary/80 backdrop-blur-sm rounded-xl p-6 border border-secondary/10 text-left"
           >
           <NoiseTexture 
           opacity={20} 
           className="z-0 rounded-xl"
           backgroundOpacity={25}
         />
-            <div class="flex items-center mb-2 justify-between">
-              <div class="flex items-center">
-                <ZoomCheckIcon
-                  class="w-10 h-10 rounded-full flex items-center justify-center text-secondary text-xl mr-3 transition-transform duration-300"
-                />
-                <h3 class="text-lg font-bold">
-                  {t("about.looking_for_title")}
-                </h3>
-              </div>
-              <span
-                class="expand-icon text-secondary transition-transform duration-300"
-                >▼</span
-              >
+            <div class="flex items-center mb-2">
+              <ZoomCheckIcon class="w-10 h-10 text-secondary mr-2" />
+              <h3 class="text-lg font-bold">
+                {t("about.looking_for_title")}
+              </h3>
             </div>
-            <div
-              data-expanded="false"
-              class="card-description h-0 group-hover:h-30 duration-500 overflow-hidden"
-            >
-              <p  class="text-fg-alt text-sm group-hover:opacity-100 text-justify transition-all duration-300 delay-300"><RichText segments={t("about.looking_for_description") as RichSegment[]} /></p>
-            </div>
-            <!-- <div
-              data-expanded="false"
-              class="card-description h-0 md:h-0 md:group-hover:h-30 transition-all duration-500 overflow-hidden"
-            >
-              <p
-                class="text-fg-alt text-sm md:opacity-0 md:group-hover:opacity-100 text-justify transition-all duration-300 delay-300"
-              >
-                {t("about.looking_for_description")}
-              </p>
-            </div> -->
+            <p class="text-fg-alt"><RichText segments={t("about.looking_for_description") as RichSegment[]} /></p>
           </div>
         </div>
       </div>
@@ -242,35 +201,6 @@ const keyAttributes = [
     if (isTouch) {
       // bubble info appears when scrolling
       window.addEventListener("scroll", handleScroll);
-
-      // dropdown cards
-      const cards = document.querySelectorAll(".card-container");
-      const cardDescriptions = document.querySelectorAll(".card-description");
-      const expandIcons = document.querySelectorAll(".expand-icon");
-      cards.forEach((card, i) => {
-        const currentCardDescription = cardDescriptions[i];
-        const currentExpandIcon = expandIcons[i];
-        if (!currentCardDescription || !currentExpandIcon) return;
-        card.addEventListener("click", () => {
-          const isExpanded =
-            currentCardDescription.getAttribute("data-expanded") === "true";
-
-          if (isExpanded) {
-            currentCardDescription.classList.remove("h-auto");
-            currentCardDescription.classList.add("h-0");
-            currentExpandIcon.classList.remove("rotate-180");
-          } else {
-            currentCardDescription.classList.remove("h-0");
-            currentCardDescription.classList.add("h-auto");
-            currentExpandIcon.classList.add("rotate-180");
-          }
-
-          currentCardDescription.setAttribute(
-            "data-expanded",
-            String(!isExpanded),
-          );
-        });
-      });
     }
   });
 </script>
@@ -293,12 +223,6 @@ const keyAttributes = [
     top: 30%;
     left: 5%;
     animation: floatBubble 10s ease-in-out infinite 2s;
-  }
-
-  .attribute-bubble-4 {
-    bottom: 10%;
-    left: 15%;
-    animation: floatBubble 9s ease-in-out infinite 3s;
   }
 
   @keyframes floatBubble {
