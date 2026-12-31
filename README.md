@@ -40,4 +40,5 @@ pnpm check:all   # style, types, tests, build and unused code
 
 ## License
 
-MIT
+MIT, for the code. The pictures are not included, because some of them show the work of
+other people.
