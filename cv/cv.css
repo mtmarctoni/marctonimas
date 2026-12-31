@@ -135,8 +135,8 @@ h2 {
   break-inside: avoid;
 }
 
-.entry:first-of-type,
-h2 + .entry {
+h2 + .entry,
+.entry:first-of-type {
   margin-top: 0;
 }
 
