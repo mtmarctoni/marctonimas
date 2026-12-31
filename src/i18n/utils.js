@@ -154,15 +154,6 @@ export const translations = {
     "skills.intermediate_title": "Intermediate",
     "skills.basic_title": "Basic",
 
-    // Projects
-    "projects.all_title": "All",
-    "projects.full_stack_title": "Full Stack",
-    "projects.blockchain_title": "Blockchain",
-    "projects.automation_title": "Automation",
-    "projects.button_code": "View Code",
-    "projects.button_demo": "View Demo",
-    "projects.button_show": "Show More",
-
     // Background
     "background.title": "Professional Background",
     "background.pageTitle": "My Professional Background & Journey",
@@ -370,15 +361,6 @@ export const translations = {
     "skills.advanced_title": "Avanzado",
     "skills.intermediate_title": "Intermedio",
     "skills.basic_title": "Básico",
-
-    // Projects
-    "projects.all_title": "Todos",
-    "projects.full_stack_title": "Full Stack",
-    "projects.blockchain_title": "Blockchain",
-    "projects.automation_title": "Automatización",
-    "projects.button_code": "Ver Código",
-    "projects.button_demo": "Ver Demo",
-    "projects.button_show": "Mostrar Más",
 
     // Background
     "background.title": "Experiencia Profesional",
