@@ -140,8 +140,6 @@ export const translations = {
     "background.pageDescription":
       "Explore the professional background, work experience and education of Marc Toni Mas, a full-stack engineer and physicist by training.",
 
-    // Certifications
-
     // Contact
     "contact.title": "Get In Touch",
     "contact.get_in_touch": "Let's Talk",
@@ -305,8 +303,6 @@ export const translations = {
     "background.pageTitle": "Mi Trayectoria y Experiencia Profesional",
     "background.pageDescription":
       "Explora la trayectoria profesional, la experiencia laboral y la formación de Marc Toni Mas, ingeniero full-stack y físico de formación.",
-
-    // Certificados
 
     // Contact
     "contact.title": "Contacto",

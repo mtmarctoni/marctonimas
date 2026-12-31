@@ -36,7 +36,6 @@ export const workExperience = {
           "Full time, before I joined MVST. Built and ran client websites in Next.js and TypeScript, from design to hosting.",
         duties: [
           "perebarcelopsicologo.com is still live, and I still look after it.",
-          "Completed the University of Helsinki's Full Stack Open courses (web, TypeScript, containers).",
           "Built Ethereum apps with Solidity, Foundry and Chainlink, with Next.js front ends.",
         ],
       },
@@ -164,7 +163,6 @@ export const workExperience = {
           "A tiempo completo, antes de entrar en MVST. Hice y mantuve webs para clientes en Next.js y TypeScript, del diseño al alojamiento.",
         duties: [
           "perebarcelopsicologo.com sigue en línea y la sigo manteniendo.",
-          "Completé los cursos Full Stack Open de la Universidad de Helsinki (web, TypeScript, contenedores).",
           "Desarrollé aplicaciones en Ethereum con Solidity, Foundry y Chainlink, con front end en Next.js.",
         ],
       },

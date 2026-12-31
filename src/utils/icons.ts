@@ -2,7 +2,6 @@ import type { SvgComponent } from "astro/types";
 import ArrowDown from "@/assets/arrow-down.svg";
 import Blockchain from "@/assets/Blockchain.svg";
 import Bulb from "@/assets/bulb.svg";
-import Certificate from "@/assets/certificate.svg";
 import Check from "@/assets/check.svg";
 import Clipboard from "@/assets/clipboard.svg";
 import Code from "@/assets/code.svg";
@@ -41,7 +40,6 @@ export const LocationIcon: SvgComponent = Location;
 export const PhoneIcon: SvgComponent = Phone;
 export const BulbIcon: SvgComponent = Bulb;
 export const ZoomCheckIcon: SvgComponent = ZoomCheck;
-export const CertificateIcon: SvgComponent = Certificate;
 export const ResearchIcon: SvgComponent = Research;
 export const WorkIcon: SvgComponent = Work;
 export const RocketIcon: SvgComponent = Rocket;
@@ -71,7 +69,6 @@ export default {
   PhoneIcon,
   BulbIcon,
   ZoomCheckIcon,
-  CertificateIcon,
   ResearchIcon,
   WorkIcon,
   RocketIcon,

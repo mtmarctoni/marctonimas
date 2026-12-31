@@ -28,10 +28,10 @@ describe("published pages", () => {
 
   afterAll(() => rmSync(outDir, { recursive: true, force: true }));
 
-  // Astro drops the line break after a value. The next word then sticks to it: "3certificates".
+  // Astro drops the line break after a value. The next word then sticks to it: "2026Marc".
   it("keep the space between a number and the next word", () => {
     for (const path of paths) {
-      expect(page(path)).not.toMatch(/\d(certificate|Marc)/);
+      expect(page(path)).not.toMatch(/\dMarc/);
     }
   });
 
