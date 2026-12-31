@@ -15,8 +15,9 @@ const { project, buttonCode, buttonDemo, imageAlt } = Astro.props as Props;
 const blurredBackground = await getImage({ src: project.image, width: 64 });
 ---
 
+<!-- Five cards in two columns would leave a gap, so the first card fills a whole row. -->
 <div
-  class="project-card flex flex-col h-full relative bg-bg-secondary rounded-xl overflow-hidden shadow-lg md:hover:shadow-xl md:hover:border-primary/70 md:hover:scale-107 transition-transform ease-in-out duration-750 border border-fg-alt group"
+  class="project-card flex flex-col lg:first:col-span-2 lg:first:flex-row h-full relative bg-bg-secondary rounded-xl overflow-hidden shadow-lg md:hover:shadow-xl md:hover:border-primary/70 md:hover:scale-107 transition-transform ease-in-out duration-750 border border-fg-alt group"
 >
   <!-- noise texture overlay -->
   <NoiseTexture
@@ -27,7 +28,7 @@ const blurredBackground = await getImage({ src: project.image, width: 64 });
     backgroundOpacity={25}
   />
 
-  <div class="relative h-48 overflow-hidden">
+  <div class="relative h-48 lg:group-first:h-auto lg:group-first:w-[46%] overflow-hidden">
     <Image
       src={project.image}
       alt={`${imageAlt} ${project.title}`}
@@ -70,7 +71,7 @@ const blurredBackground = await getImage({ src: project.image, width: 64 });
     <h3 class="text-xl font-bold mb-2">{project.title}</h3>
     <p class="text-fg mb-4">{project.description}</p>
 
-    <div class="flex flex-wrap gap-2 mb-4">
+    <div class="flex flex-wrap gap-2">
       {
         project.tags.map((tag: string) => (
           <span class="z-20 px-2 py-1 border-1 border-primary/20 bg-accent/20 text-fg rounded-full text-xs hover:bg-accent/70">

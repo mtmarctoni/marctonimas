@@ -1,6 +1,7 @@
 import bulletinReaderImage from "@/assets/projects/bulletin-reader.webp";
 import finanzappImage from "@/assets/projects/finanzapp.png";
 import futmondoBotImage from "@/assets/projects/futmondobot.webp";
+import masRexachImage from "@/assets/projects/masrexach.webp";
 import pereBarceloImage from "@/assets/projects/perebarcelo.webp";
 
 export const projectSection = {
@@ -18,7 +19,7 @@ export const projectSection = {
   },
 };
 
-// One list for both languages, so the order, the pictures and the links are always the same.
+// One list for both languages, so the order and the pictures are always the same.
 export const projectList = [
   {
     en: {
@@ -34,6 +35,23 @@ export const projectList = [
     image: finanzappImage,
     tags: ["Next.js", "TypeScript", "PostgreSQL", "AI SDK", "Playwright"],
     codeUrl: "https://github.com/mtmarctoni/finanzapp",
+  },
+  {
+    en: {
+      title: "Majorcan Painter's Website",
+      description:
+        "The official website of Antoni Mas Rexach, in Spanish, Catalan and English. Visitors look at his paintings, read about his life, and ask about a work they like. I rebuilt it in 2026, and I still run it.",
+      demoUrl: "https://masrexach.com/en/",
+    },
+    es: {
+      title: "Web de un Pintor Mallorquín",
+      description:
+        "La web oficial de Antoni Mas Rexach, en castellano, catalán e inglés. Los visitantes ven sus cuadros, conocen su vida y preguntan por la obra que les gusta. La rehíce en 2026 y la sigo manteniendo.",
+      demoUrl: "https://masrexach.com/",
+    },
+    image: masRexachImage,
+    tags: ["Astro", "TypeScript", "Tailwind CSS", "Cloudflare Workers", "Vitest"],
+    codeUrl: "https://github.com/mtmarctoni/masrexach",
   },
   {
     en: {
