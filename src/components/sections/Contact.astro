@@ -125,9 +125,10 @@ const t = useTranslations(lang);
               <div
                 class="mt-12 p-6 bg-bg-alt rounded-xl border border-primary/10 quote-card"
               >
-                <p class="text-fg-secondary text-sm italic">
-                  "{t("contact.quote")}"
-                </p>
+                <figure class="text-fg-secondary text-sm">
+                  <blockquote class="italic">"{t("contact.quote")}"</blockquote>
+                  <figcaption class="mt-2">{t("contact.quote_author")}</figcaption>
+                </figure>
               </div>
             </div>
           </div>

@@ -12,12 +12,14 @@ export const translations = {
   en: {
     "site.cvLink": "/transcripts/CV_MarcToniMas.pdf",
     "site.title": MY_NAME_LOGO,
-    "site.description": "Web3 Developer Portfolio",
-    "site.keywords": "web3, blockchain, full stack developer, software engineer, portfolio",
+    "site.description":
+      "Full-Stack Engineer at MVST, physicist by training. 13 years of code in science, solar energy and the web.",
+    "site.keywords":
+      "full-stack engineer, typescript, next.js, web performance, accessibility, ai agents, portfolio",
 
     "person.name": MY_NAME_LOGO,
     "person.url": MY_WEB,
-    "person.jobTitle": "Full Stack Developer & Blockchain Enthusiast",
+    "person.jobTitle": "Full-Stack Engineer",
     "person.sameAs.linkedin": `https://www.linkedin.com/in/${MY_LINKEDIN}/`,
     "person.sameAs.github": `https://github.com/${MY_GITHUB}`,
 
@@ -38,17 +40,17 @@ export const translations = {
 
     // Hero
     "hero.title": [
-      { text: "Full Stack Developer & " },
+      { text: "Full-Stack Engineer. " },
       {
-        text: "Blockchain",
+        text: "Physicist",
         className: "bg-gradient-to-r from-accent to-tertiary bg-clip-text text-transparent",
       },
-      { text: " Enthusiast" },
+      { text: " by training." },
     ],
     "hero.subtitle": [
-      { text: "Bridging the gap between traditional web and " },
+      { text: "13 years of code in " },
       {
-        text: "decentralized technologies",
+        text: "science, solar energy and the web",
         className:
           "font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent text-2xl md:text-3xl",
       },
@@ -68,69 +70,39 @@ export const translations = {
 
     // About
     "about.title": "About Me",
-    "about.name": "Marc Antoni Mas",
+    "about.name": MY_NAME_LOGO,
     "about.CV": "Resume",
     "about.view_CV": "View",
     "about.download_CV": "Download",
-    "about.attribute.innovator": "Innovator",
     "about.attribute.developer": "Developer",
     "about.attribute.web3": "Web3",
     "about.attribute.blockchain": "Blockchain",
     "about.short_bio": [
-      { text: "Passionate about " },
-      {
-        text: "AI-driven development",
-        className: "text-primary font-semibold text-2xl",
-      },
-      { text: ", " },
-      { text: "blockchain", className: "text-primary font-semibold text-2xl" },
-      { text: " technology, and cutting-edge " },
-      { text: "Web3", className: "text-primary font-semibold text-2xl" },
-      { text: " applications." },
+      { text: "I " },
+      { text: "measure", className: "text-primary font-semibold text-2xl" },
+      { text: " before I claim. That is the " },
+      { text: "physicist", className: "text-primary font-semibold text-2xl" },
+      { text: " in me." },
     ],
     "about.what_i_do_title": "What I Do",
     "about.what_i_do_description": [
+      { text: "I build websites and keep them " },
+      { text: "fast, accessible and secure", className: "font-semibold text-secondary" },
       {
-        text: "I design and build robust, scalable applications on the full stack, integrating ",
+        text: ". On the slowest campaign page of a client’s website, the main content now shows in ",
       },
-      { text: "AI solutions", className: "font-semibold text-secondary" },
-      { text: " and " },
-      {
-        text: "blockchain technologies",
-        className: "font-semibold text-secondary",
-      },
-      {
-        text: " into smart, secure, and intuitive experiences. My background includes the development of smart contracts, ",
-      },
-      {
-        text: "decentralized applications",
-        className: "font-semibold text-secondary",
-      },
-      { text: ", and the utilization of AI for " },
-      {
-        text: "process automation",
-        className: "font-semibold text-secondary",
-      },
-      { text: " and feature augmentation." },
+      { text: "1.25 s instead of about 3.2 s", className: "font-semibold text-secondary" },
+      { text: ", in lab tests. When a fix does not help, I write that down too." },
     ],
-    "about.looking_for_title": "What I'm Looking For",
+    "about.looking_for_title": "What I Work On Now",
     "about.looking_for_description": [
-      { text: "I am looking forward to joining an " },
-      { text: "innovative team", className: "font-semibold text-secondary" },
-      { text: " that develops projects that harness the power of " },
-      { text: "AI, Web3,", className: "font-semibold text-secondary" },
-      { text: " and " },
-      { text: "blockchain", className: "font-semibold text-secondary" },
+      { text: "At MVST I run a " },
+      { text: "multilingual Next.js website", className: "font-semibold text-secondary" },
       {
-        text: ". I'm seeking an open culture that allows me to ",
+        text: " for an international intellectual-property services firm: its performance, its accessibility and the production side. Next to it I build my own ",
       },
-      {
-        text: "collaborate, learn,",
-        className: "font-semibold text-secondary",
-      },
-      { text: " and " },
-      { text: "work", className: "font-semibold text-secondary" },
-      { text: " towards providing next-generation digital solutions." },
+      { text: "AI review agents", className: "font-semibold text-secondary" },
+      { text: ", which check my code before a person reads it." },
     ],
     "about.learn_more_background": [
       { text: "Learn more about my " },
@@ -150,9 +122,6 @@ export const translations = {
     "skills.backend_title": "Backend",
     "skills.tools_title": "Tools & Infrastructure",
     "skills.all": "All",
-    "skills.advanced_title": "Advanced",
-    "skills.intermediate_title": "Intermediate",
-    "skills.basic_title": "Basic",
 
     // Projects
     "projects.all_title": "All",
@@ -167,19 +136,16 @@ export const translations = {
     "background.title": "Professional Background",
     "background.pageTitle": "My Professional Background & Journey",
     "background.pageDescription":
-      "Explore the professional background, work experience, and education of Marc Toni Mas, a Full Stack Developer & Blockchain Enthusiast.",
-
-    // Certifications
+      "Explore the professional background, work experience and education of Marc Toni Mas, a full-stack engineer and physicist by training.",
 
     // Contact
     "contact.title": "Get In Touch",
     "contact.get_in_touch": "Let's Talk",
     "contact.invite":
-      "Whether you have questions, ideas, or just want to chat, I'd love to hear from you. Let's start a conversation and see where it leads!",
+      "Ask me about web performance, accessibility, or how to make AI agents check their own work.",
     "contact.quote":
-      "To give real service you must add something which cannot be bought or measured with money, and that is sincerity and integrity.",
-    "contact.description":
-      "Interested in working together? Have a project in mind? Feel free to reach out!",
+      "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+    "contact.quote_author": "Richard Feynman, physicist, 1974",
     "contact.cta": "Contact Me",
 
     // Footer
@@ -191,7 +157,7 @@ export const translations = {
 
     // languages
     "languages.title": "Languages",
-    "languages.description": "Speak, Code and Design",
+    "languages.description": "The ones I speak",
     "languages.spanish": "Spanish",
     "languages.spanish_level": "Native",
     "languages.catalan": "Catalan",
@@ -204,14 +170,15 @@ export const translations = {
 
   es: {
     "site.cvLink": "/transcripts/CV_MarcToniMas_ES.pdf",
-    "site.title": "Portafolio de Desarrollador Web3",
-    "site.description": "Portafolio de Marc Toni Mas, desarrollador Web3",
+    "site.title": MY_NAME_LOGO,
+    "site.description":
+      "Ingeniero Full-Stack en MVST, físico de formación. 13 años de código en ciencia, energía solar y web.",
     "site.keywords":
-      "web3, blockchain, desarrollador full stack, ingeniero de software, portafolio",
+      "ingeniero full-stack, typescript, next.js, rendimiento web, accesibilidad, agentes de ia, portafolio",
 
     "person.name": MY_NAME_LOGO,
     "person.url": `${MY_WEB}/es`,
-    "person.jobTitle": "Desarrollador Full Stack y Entusiasta de Blockchain",
+    "person.jobTitle": "Ingeniero Full-Stack",
     "person.sameAs.linkedin": `https://www.linkedin.com/in/${MY_LINKEDIN}/`,
     "person.sameAs.github": `https://github.com/${MY_GITHUB}`,
 
@@ -232,26 +199,20 @@ export const translations = {
 
     // Hero
     "hero.title": [
-      { text: "Desarrollador Full Stack orientado a " },
+      { text: "Ingeniero Full-Stack. " },
       {
-        text: "Blockchain",
+        text: "Físico",
         className: "bg-gradient-to-r from-accent to-tertiary bg-clip-text text-transparent",
       },
+      { text: " de formación." },
     ],
     "hero.subtitle": [
-      { text: "Integrando " },
+      { text: "13 años de código en " },
       {
-        text: "web3",
+        text: "ciencia, energía solar y web",
         className:
           "font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent text-2xl md:text-3xl",
       },
-      { text: " y tecnologías " },
-      {
-        text: "descentralizadas",
-        className:
-          "font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent text-2xl md:text-3xl",
-      },
-      { text: " en la web tradicional " },
     ],
     "hero.cta_primary": "Ver Proyectos",
     "hero.cta_secondary": "Contacto",
@@ -268,86 +229,41 @@ export const translations = {
 
     // About
     "about.title": "Sobre Mí",
-    "about.name": "Marc Antoni Mas",
+    "about.name": MY_NAME_LOGO,
     "about.CV": "Currículo",
     "about.view_CV": "Ver",
     "about.download_CV": "Descargar",
-    "about.attribute.innovator": "Inovador",
     "about.attribute.developer": "Desarrollador",
     "about.attribute.web3": "Web3",
     "about.attribute.blockchain": "Blockchain",
     "about.short_bio": [
-      { text: "Apasionado por el " },
-      {
-        text: "desarrollo impulsado por IA",
-        className: "text-primary font-semibold text-2xl",
-      },
-      { text: ", la tecnología " },
-      {
-        text: "blockchain",
-        className: "text-primary font-semibold text-2xl",
-      },
-      { text: " y las aplicaciones " },
-      {
-        text: "Web3",
-        className: "text-primary font-semibold text-2xl",
-      },
-      { text: " más innovadoras." },
+      { text: "Antes de afirmar algo, lo " },
+      { text: "mido", className: "text-primary font-semibold text-2xl" },
+      { text: ". Es el " },
+      { text: "físico", className: "text-primary font-semibold text-2xl" },
+      { text: " que llevo dentro." },
     ],
     "about.what_i_do_title": "Lo que hago",
     "about.what_i_do_description": [
-      { text: "Desarrollo aplicaciones robustas y escalables en todo el stack, integrando " },
+      { text: "Creo webs y las mantengo " },
+      { text: "rápidas, accesibles y seguras", className: "font-semibold text-secondary" },
       {
-        text: "soluciones de IA",
-        className: "font-semibold text-secondary",
+        text: ". En la página de campaña más lenta de la web de un cliente, el contenido principal aparece ahora en ",
       },
-      { text: " y " },
+      { text: "1,25 s en lugar de unos 3,2 s", className: "font-semibold text-secondary" },
       {
-        text: "blockchain",
-        className: "font-semibold text-secondary",
+        text: ", en pruebas de laboratorio. Y cuando un cambio no sirve, también lo dejo por escrito.",
       },
-      {
-        text: " para crear experiencias inteligentes, seguras e intuitivas. Mi experiencia incluye el desarrollo de smart contracts, ",
-      },
-      {
-        text: "aplicaciones descentralizadas",
-        className: "font-semibold text-secondary",
-      },
-      { text: " y el uso de IA para la " },
-      {
-        text: "automatización de procesos",
-        className: "font-semibold text-secondary",
-      },
-      { text: "." },
     ],
-    "about.looking_for_title": "Qué busco",
+    "about.looking_for_title": "En qué trabajo ahora",
     "about.looking_for_description": [
-      { text: "Estoy deseando unirme a un " },
+      { text: "En MVST llevo una " },
+      { text: "web multilingüe en Next.js", className: "font-semibold text-secondary" },
       {
-        text: "equipo innovador",
-        className: "font-semibold text-secondary",
+        text: " para una empresa internacional de servicios de propiedad intelectual: su rendimiento, su accesibilidad y la parte de producción. Además, he creado mis propios ",
       },
-      { text: " que desarrolle proyectos que aprovechen el potencial de la " },
-      {
-        text: "IA, Web3",
-        className: "font-semibold text-secondary",
-      },
-      { text: " y la " },
-      {
-        text: "blockchain",
-        className: "font-semibold text-secondary",
-      },
-      { text: ". Busco una cultura abierta que me permita " },
-      {
-        text: "colaborar, aprender",
-        className: "font-semibold text-secondary",
-      },
-      { text: " y " },
-      {
-        text: "trabajar",
-        className: "font-semibold text-secondary",
-      },
-      { text: " para ofrecer soluciones digitales de próxima generación." },
+      { text: "agentes de revisión con IA", className: "font-semibold text-secondary" },
+      { text: ", que revisan mi código antes de que lo lea una persona." },
     ],
     "about.learn_more_background": [
       { text: "Conoce más sobre mi " },
@@ -367,9 +283,6 @@ export const translations = {
     "skills.backend_title": "Backend",
     "skills.tools_title": "Herramientas & Infraestructura",
     "skills.all": "Todas",
-    "skills.advanced_title": "Avanzado",
-    "skills.intermediate_title": "Intermedio",
-    "skills.basic_title": "Básico",
 
     // Projects
     "projects.all_title": "Todos",
@@ -384,19 +297,16 @@ export const translations = {
     "background.title": "Experiencia Profesional",
     "background.pageTitle": "Mi Trayectoria y Experiencia Profesional",
     "background.pageDescription":
-      "Explora la trayectoria profesional, experiencia laboral y educación de Marc Toni Mas, Desarrollador Full Stack y Entusiasta de Blockchain.",
-
-    // Certificados
+      "Explora la trayectoria profesional, la experiencia laboral y la formación de Marc Toni Mas, ingeniero full-stack y físico de formación.",
 
     // Contact
     "contact.title": "Contacto",
     "contact.get_in_touch": "Hablemos",
     "contact.invite":
-      "Siempre es emocionante conectar con otros profesionales y discutir posibles colaboraciones. Si tienes preguntas, ideas o simplemente quieres charlar, me encantaría saber de ti. ¡Empecemos y a ver hasta dónde llegamos!",
+      "Pregúntame por el rendimiento web, la accesibilidad o cómo hacer que los agentes de IA revisen su propio trabajo.",
     "contact.quote":
-      "Para ofrecer un servicio genuino, hay que agregar algo que no se compra ni se mide con dinero, y eso es sinceridad e integridad.",
-    "contact.description":
-      "¿Interesado en trabajar juntos? ¿Tienes un proyecto en mente? ¡No dudes en contactarme!",
+      "El primer principio es que no debes engañarte a ti mismo, y tú eres la persona más fácil de engañar.",
+    "contact.quote_author": "Richard Feynman, físico, 1974",
     "contact.cta": "Contáctame",
 
     // Footer
@@ -408,7 +318,7 @@ export const translations = {
 
     // languages
     "languages.title": "Idiomas",
-    "languages.description": "que Hablo, Programo y Diseño",
+    "languages.description": "Los que hablo",
     "languages.spanish": "Castellano",
     "languages.spanish_level": "Nativo",
     "languages.catalan": "Catalán",

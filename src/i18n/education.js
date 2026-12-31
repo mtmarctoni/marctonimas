@@ -1,7 +1,7 @@
 export const education = {
   en: {
     title: "Education",
-    subtitle: "Key Achievments",
+    subtitle: "Key Achievements",
     transcriptButton: "View Official Transcript",
     educationList: [
       {
@@ -14,20 +14,20 @@ export const education = {
         year: "2018 - 2019",
         city: "Barcelona",
         description:
-          "Gained in-depth knowledge of solar energy systems, from cell physics to large-scale implementation. Conducted thesis research on hydrogen as a future energy vector, exploring its potential as a clean fuel for electric vehicles and storage solution in the evolving global energy landscape.",
+          "Solar energy, from the physics of a cell to large installations. My thesis was on hydrogen as an energy vector: a clean fuel for electric vehicles, and a way to store energy.",
         transcript: "",
       },
       {
         id: 2,
         img: "/media/uniwien-logo.webp",
         imgD: "/media/uniwien-logo-dark.webp",
-        degree: "Erasmus Semester, Physics",
+        degree: "Erasmus Exchange, Physics",
         university: "Universität Wien",
         link: "https://www.univie.ac.at",
-        year: "Winter Semester 2018",
+        year: "January - June 2018",
         city: "Vienna",
         description:
-          "Completed a semester at the University of Vienna, focusing on advanced quantum physics. Excelled in Quantum Thermodynamics, Optics, and Mechanics courses. This experience deepened my understanding of quantum concepts and provided international academic exposure.",
+          "An Erasmus semester at the University of Vienna, from January to June 2018. I took Quantum physics II, and Thermodynamics and statistical mechanics. In the same months I kept working remotely on my molecular dynamics research for ICMAB-CSIC.",
         transcript: "",
       },
       {
@@ -39,7 +39,8 @@ export const education = {
         link: "https://www.uab.cat",
         year: "2015 - 2019",
         city: "Barcelona",
-        description: "",
+        description:
+          "Final project: the origin of life, with molecular dynamics simulations of prebiotic molecules. It grew out of my research at ICMAB-CSIC.",
         transcript: "",
       },
       {
@@ -51,7 +52,8 @@ export const education = {
         link: "https://www.uab.cat",
         year: "2013 - 2017",
         city: "Barcelona",
-        description: "",
+        description:
+          "Final project: the characterisation of ultrafast laser pulses. It grew out of my months at ICFO.",
         transcript: "",
       },
     ],
@@ -71,20 +73,20 @@ export const education = {
         year: "2018 - 2019",
         city: "Barcelona",
         description:
-          "Adquisición de conocimientos avanzados en sistemas de energía solar, abarcando desde los fundamentos físicos de las celdas fotovoltaicas hasta la implementación de proyectos a gran escala. Investigación en el hidrógeno como vector energético del futuro, analizando su potencial como combustible limpio para vehículos eléctricos y como solución de almacenamiento energético en el contexto de la transición energética global.",
+          "Energía solar, desde la física de una célula hasta las grandes instalaciones. Mi trabajo de fin de máster trató del hidrógeno como vector energético: un combustible limpio para vehículos eléctricos y una forma de almacenar energía.",
         transcript: "",
       },
       {
         id: 2,
         img: "/media/uniwien-logo.webp",
         imgD: "/media/uniwien-logo-dark.webp",
-        degree: "Semestre Erasmus, Física",
+        degree: "Erasmus, Física",
         university: "Universität Wien",
         link: "https://www.univie.ac.at",
-        year: "Semestre de Invierno 2018",
+        year: "Enero - Junio 2018",
         city: "Viena",
         description:
-          "Realización de un semestre de estudios en la Universidad de Viena, con enfoque en física cuántica avanzada. Esta experiencia internacional permitió profundizar en conceptos cuánticos complejos y ampliar la perspectiva académica en un entorno multicultural.",
+          "Un semestre Erasmus en la Universidad de Viena, de enero a junio de 2018. Cursé Física Cuántica II y Termodinámica y Mecánica Estadística. En esos meses seguí trabajando en remoto en mi investigación de dinámica molecular para el ICMAB-CSIC.",
         transcript: "",
       },
       {
@@ -96,7 +98,8 @@ export const education = {
         link: "https://www.uab.cat",
         year: "2015 - 2019",
         city: "Barcelona",
-        description: "",
+        description:
+          "Trabajo de fin de grado: el origen de la vida, con simulaciones de dinámica molecular de moléculas prebióticas. Salió de mi investigación en el ICMAB-CSIC.",
         transcript: "",
       },
       {
@@ -108,7 +111,8 @@ export const education = {
         link: "https://www.uab.cat",
         year: "2013 - 2017",
         city: "Barcelona",
-        description: "",
+        description:
+          "Trabajo de fin de grado: la caracterización de pulsos láser ultracortos. Salió de mis meses en el ICFO.",
         transcript: "",
       },
     ],
