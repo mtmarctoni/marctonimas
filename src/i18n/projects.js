@@ -1,307 +1,102 @@
-import aiOrderProcessorImage from "@/assets/projects/ai-order-processor.png";
-import cryptoCasinoImage from "@/assets/projects/cryptocasino.png";
+import bulletinReaderImage from "@/assets/projects/bulletin-reader.webp";
 import finanzappImage from "@/assets/projects/finanzapp.png";
-import fundMeImage from "@/assets/projects/fundme.png";
-import handballImage from "@/assets/projects/handball.png";
-import learnDailyWordImage from "@/assets/projects/learndailyword.png";
-import livePaletteAiImage from "@/assets/projects/livepaletteai.png";
-import pereBarceloImage from "@/assets/projects/perebarcelo.png";
-import webScrapingImage from "@/assets/projects/webscraping.png";
-import zanoMonitorImage from "@/assets/projects/zanomonitor.png";
+import futmondoBotImage from "@/assets/projects/futmondobot.webp";
+import masRexachImage from "@/assets/projects/masrexach.webp";
+import pereBarceloImage from "@/assets/projects/perebarcelo.webp";
 
 export const projectSection = {
   en: {
     title: "My Projects",
-    subtitle: "",
     buttonCode: "View Code",
-    buttonDemo: "Live Demo",
-    projectList: [
-      {
-        title: "Personal Finance Tracker",
-        description:
-          "A comprehensive personal finance management application. Tracking income, expenses, and investments in one place with powerful analytics and reporting features.",
-        image: finanzappImage,
-        tags: ["Nextjs", "API", "Tailwind", "Vercel", "PostgreSQL", "NeonDB"],
-        demoUrl: "https://finanzapp-unicap.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/finanzapp",
-        status: "completed",
-        category: "full-stack",
-      },
-      {
-        title: "Live Palette AI",
-        description:
-          "A smart color palette generator powered by AI, enabling users to create, edit, and manage beautiful palettes in real time. Features intuitive UI, responsive design, and seamless palette export.",
-        image: livePaletteAiImage,
-        tags: ["TypeScript", "Next.js", "Tailwind CSS", "AI", "Supabase", "Vercel"],
-        demoUrl: "https://live-palette-ai.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/live-palette-ai",
-        status: "ongoing",
-        category: "full-stack",
-      },
-      {
-        title: "Decentralize Lottery App",
-        description: "A lottery app on the ethereum blockchain using Chainlink as oracle",
-        tags: ["Nextjs", "Typescript", "Solidity", "Foundry", "Tailwind", "Vercel"],
-        demoUrl: "https://foundry-lottery.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/foundry-lottery",
-        status: "ongoing",
-        category: "blockchain",
-      },
-      {
-        title: "Handball Training App",
-        description:
-          "A personal trainer app focused on handball off-season conditioning, strength, power, agility, and endurance training.",
-        image: handballImage,
-        tags: ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "NeonDB", "Tailwind CSS"],
-        demoUrl: "https://workout-plan-sage.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/workout-plan",
-        status: "ongoing",
-        category: "full-stack",
-      },
-      {
-        title: "Learn Daily Word",
-        description:
-          "Daily English vocabulary app for friends. Generates a new word each day with definition, phonetics, Spanish translation, examples, and audio using a Hugging Face LLM. Features history, interactive review, and optimized for shared mobile/web use.",
-        image: learnDailyWordImage,
-        tags: ["TypeScript", "Next.js", "Supabase", "Tailwind CSS", "AI", "Vercel"],
-        demoUrl: "https://v0-english-learning-app-nine-psi.vercel.app",
-        codeUrl: "https://github.com/mtmarctoni/learn-daily-word",
-        status: "completed",
-        category: "full-stack",
-      },
-      {
-        title: "AI Order Processor",
-        description:
-          "An AI-powered web app that automates extraction and transformation of order data from any file format (PDF, Excel, images, etc.) into ready-to-upload documents using custom templates.",
-        image: aiOrderProcessorImage,
-        tags: [
-          "Typescript",
-          "React",
-          "Express",
-          "Supabase",
-          "AI",
-          "OCR",
-          "Tailwind",
-          "Langchain",
-          "Pinecone",
-        ],
-        demoUrl: "",
-        codeUrl: "https://github.com/mtmarctoni/order-processor",
-        status: "ongoing",
-        category: "automation",
-      },
-      {
-        title: "Psychology Website",
-        description:
-          "Comprehensive and responsive website for a psychology practice, PereBarceloPsicologo.",
-        image: pereBarceloImage,
-        tags: ["Nextjs", "Typescrip", "Tailwind", "Headless WP", "Vercel"],
-        demoUrl: "https://app.perebarcelopsicologo.com",
-        codeUrl: "https://github.com/mtmarctoni/perebarcelopsicologo",
-        status: "completed",
-        category: "full-stack",
-      },
-      // {
-      //   title: "CodeCraft Studio - Portfolio & Business Website",
-      //   description:
-      //     "A comprehensive business portfolio website featuring modern web development services, blockchain solutions, and business automation.",
-      //   image:
-      //     "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop&auto=format&q=80",
-      //   tags: [
-      //     "Astro",
-      //     "TypeScript",
-      //     "Tailwind CSS",
-      //     "Supabase",
-      //     "Stripe",
-      //     "Resend",
-      //   ],
-      //   demoUrl: "https://code-craft-studio.netlify.app/",
-      //   codeUrl: "https://github.com/mtmarctoni/freelance-ws",
-      //   status: "completed",
-      //   category: "full-stack",
-      // },
-      {
-        title: "Zano Monitor",
-        description:
-          "A monitoring dashboard for tracking Zano blockchain activity, node status, development activity and social activity. Designed for real-time visibility of network operations.",
-        image: zanoMonitorImage,
-        tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-        demoUrl: "https://zano-monitor.vercel.app",
-        codeUrl: "https://github.com/mtmarctoni/zano-monitor",
-        status: "ongoing",
-        category: "full-stack",
-      },
-      {
-        title: "Crypto Casino Landing Page",
-        description:
-          "A modern crypto casino landing page featuring wallet integration, multiple gambling games, and responsive design.",
-        image: cryptoCasinoImage,
-        tags: ["TypeScript", "Next.js", "Wagmi", "Tailwind CSS", "Vercel"],
-        demoUrl: "https://crypto-casino-landing.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/crypto-casino-landing",
-        status: "completed",
-        category: "blockchain",
-      },
-      {
-        title: "Web3 Fund Me",
-        description:
-          "Basic Fund Me web3 app using foundry for testing and deploy the smart contract on local network.",
-        image: fundMeImage,
-        tags: ["Solidity", "React", "Ethers.js", "Metamask", "Foundry", "Tailwind"],
-        demoUrl: "",
-        codeUrl: "https://github.com/mtmarctoni/foundry-fundme",
-        status: "completed",
-        category: "blockchain",
-      },
-      {
-        title: "Web Scraping BOIB",
-        description:
-          "A robust web scraping application designed to extract and process data from the BOIB (Butlletí Oficial de les Illes Balears) website.",
-        image: webScrapingImage,
-        tags: ["node.js", "Typescript", "cheerio", "axios", "nodemailer"],
-        demoUrl: "",
-        codeUrl: "https://github.com/mtmarctoni/webscrapingboib",
-        status: "completed",
-        category: "automation",
-      },
-    ],
+    buttonDemo: "Visit Site",
+    imageAlt: "Screenshot of",
   },
   es: {
     title: "Mis Proyectos",
-    subtitle: "",
     buttonCode: "Ver Código",
-    buttonDemo: "Visitar página",
-
-    projectList: [
-      {
-        title: "Gestor de Finanzas Personales",
-        description:
-          "Una aplicación integral para la gestión de finanzas personales. Permite el seguimiento de ingresos, gastos e inversiones en un solo lugar, con potentes funciones de análisis y generación de informes.",
-        image: finanzappImage,
-        tags: ["Nextjs", "API", "Tailwind", "Vercel", "PostgreSQL", "NeonDB"],
-        demoUrl: "https://finanzapp-unicap.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/finanzapp",
-        status: "completed",
-        category: "full-stack",
-      },
-      {
-        title: "Aplicación de Entrenamiento de Balonmano",
-        description:
-          "Aplicación de entrenador personal centrada en la preparación fuera de temporada de balonmano: fuerza, potencia, agilidad y resistencia.",
-        image: handballImage,
-        tags: ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "NeonDB", "Tailwind CSS"],
-        demoUrl: "https://workout-plan-sage.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/workout-plan",
-        status: "ongoing",
-        category: "full-stack",
-      },
-      {
-        title: "Web3 Finánciame",
-        description:
-          "Aplicación web3 básica de Fund Me que utiliza Foundry para probar e implementar el contrato inteligente en red local.",
-        image: fundMeImage,
-        tags: ["Solidity", "React", "Ethers.js", "Metamask", "Foundry", "Tailwind"],
-        demoUrl: "",
-        codeUrl: "https://github.com/mtmarctoni/foundry-fundme",
-        status: "completed",
-        category: "blockchain",
-      },
-      {
-        title: "Sitio Web de Psicología",
-        description:
-          "Sitio web completo y adaptable para la consulta de psicología PereBarceloPsicologo.",
-        image: pereBarceloImage,
-        tags: ["Nextjs", "Typescrip", "Tailwind", "Headless WP", "Vercel"],
-        demoUrl: "https://app.perebarcelopsicologo.com",
-        codeUrl: "https://github.com/mtmarctoni/perebarcelopsicologo",
-        status: "completed",
-        category: "full-stack",
-      },
-      {
-        title: "Aplicación de Lotería Descentralizada",
-        description:
-          "Aplicación de lotería en la blockchain de Ethereum utilizando Chainlink como oráculo.",
-        tags: ["Nextjs", "Typescript", "Solidity", "Foundry", "Tailwind", "Vercel"],
-        demoUrl: "https://foundry-lottery.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/foundry-lottery",
-        status: "ongoing",
-        category: "blockchain",
-      },
-      {
-        title: "Procesador de Pedidos con IA",
-        description:
-          "Aplicación web impulsada por IA que automatiza la extracción y transformación de datos de pedidos desde cualquier formato de archivo (PDF, Excel, imágenes, etc.) a documentos listos para subir mediante plantillas personalizadas.",
-        image: aiOrderProcessorImage,
-        tags: [
-          "Typescript",
-          "React",
-          "Express",
-          "Supabase",
-          "IA",
-          "OCR",
-          "Tailwind",
-          "Langchain",
-          "Pinecone",
-        ],
-        demoUrl: "",
-        codeUrl: "https://github.com/mtmarctoni/order-processor",
-        status: "ongoing",
-        category: "automation",
-      },
-      {
-        title: "Aprende Palabra Diaria",
-        description:
-          "Aplicación diaria de vocabulario en inglés para amigos. Genera una nueva palabra cada día con definición, fonética, traducción al español, ejemplos y audio usando un modelo LLM de Hugging Face. Incluye historial, repaso interactivo y está optimizada para uso compartido en móvil/web.",
-        image: learnDailyWordImage,
-        tags: ["TypeScript", "Next.js", "Supabase", "Tailwind CSS", "AI", "Vercel"],
-        demoUrl: "https://v0-english-learning-app-nine-psi.vercel.app",
-        codeUrl: "https://github.com/mtmarctoni/learn-daily-word",
-        status: "completed",
-        category: "full-stack",
-      },
-      {
-        title: "Monitor de Zano",
-        description:
-          "Panel de control para monitorizar la actividad de la blockchain Zano, estado de nodos, actividad de desarrollo y actividad social. Diseñado para visibilidad en tiempo real de las operaciones de la red.",
-        image: zanoMonitorImage,
-        tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-        demoUrl: "https://zano-monitor.vercel.app",
-        codeUrl: "https://github.com/mtmarctoni/zano-monitor",
-        status: "ongoing",
-        category: "full-stack",
-      },
-      {
-        title: "Landing Page de Casino Cripto",
-        description:
-          "Landing page moderna para casino cripto con integración de wallet, varios juegos de azar y diseño responsivo.",
-        image: cryptoCasinoImage,
-        tags: ["TypeScript", "Next.js", "Wagmi", "Tailwind CSS", "Vercel"],
-        demoUrl: "https://crypto-casino-landing.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/crypto-casino-landing",
-        status: "completed",
-        category: "blockchain",
-      },
-      {
-        title: "Live Palette IA",
-        description:
-          "Generador inteligente de paletas de colores impulsado por IA, permite crear, editar y gestionar paletas en tiempo real. Incluye UI intuitiva, diseño responsivo y exportación de paletas.",
-        tags: ["TypeScript", "Next.js", "Tailwind CSS", "AI", "Supabase", "Vercel"],
-        demoUrl: "https://live-palette-ai.vercel.app/",
-        codeUrl: "https://github.com/mtmarctoni/live-palette-ai",
-        status: "ongoing",
-        category: "full-stack",
-      },
-      {
-        title: "Web Scraping BOIB",
-        description:
-          "Aplicación robusta de web scraping diseñada para extraer y procesar datos del BOIB (Butlletí Oficial de les Illes Balears).",
-        image: webScrapingImage,
-        tags: ["node.js", "Typescript", "cheerio", "axios", "nodemailer"],
-        demoUrl: "",
-        codeUrl: "https://github.com/mtmarctoni/webscrapingboib",
-        status: "completed",
-        category: "automation",
-      },
-    ],
+    buttonDemo: "Visitar la web",
+    imageAlt: "Captura de",
   },
 };
+
+// One list for both languages, so the order and the pictures are always the same.
+export const projectList = [
+  {
+    en: {
+      title: "Personal Finance Tracker",
+      description:
+        'The app I use for my own money. I type an expense, photograph the receipt, or tell an AI agent "15 euros on gas". It fills in the rest and shows me where the money goes.',
+    },
+    es: {
+      title: "Gestor de Finanzas Personales",
+      description:
+        "La app con la que llevo mis cuentas. Escribo un gasto, hago una foto al ticket o le digo a un agente de IA «15 euros de gasolina». La app completa el resto y me enseña en qué se va el dinero.",
+    },
+    image: finanzappImage,
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "AI SDK", "Playwright"],
+    codeUrl: "https://github.com/mtmarctoni/finanzapp",
+  },
+  {
+    en: {
+      title: "Majorcan Painter's Website",
+      description:
+        "The official website of Antoni Mas Rexach, in Spanish, Catalan and English. Visitors look at his paintings, read about his life, and ask about a work they like. I rebuilt it in 2026, and I still run it.",
+      demoUrl: "https://masrexach.com/en/",
+    },
+    es: {
+      title: "Web de un Pintor Mallorquín",
+      description:
+        "La web oficial de Antoni Mas Rexach, en castellano, catalán e inglés. Los visitantes ven sus cuadros, conocen su vida y preguntan por la obra que les gusta. La rehíce en 2026 y la sigo manteniendo.",
+      demoUrl: "https://masrexach.com/",
+    },
+    image: masRexachImage,
+    tags: ["Astro", "TypeScript", "Tailwind CSS", "Cloudflare Workers", "Vitest"],
+    codeUrl: "https://github.com/mtmarctoni/masrexach",
+  },
+  {
+    en: {
+      title: "Sports Psychologist's Website",
+      description:
+        "The website of a sports psychologist, in Spanish and Catalan. Athletes see how the sessions work and ask for a free first one. I built it in 2025, and I still run it.",
+    },
+    es: {
+      title: "Web de un Psicólogo Deportivo",
+      description:
+        "La web de un psicólogo deportivo, en castellano y catalán. Los deportistas ven cómo son las sesiones y piden una primera gratis. La hice en 2025 y la sigo manteniendo.",
+    },
+    image: pereBarceloImage,
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "next-intl", "Playwright"],
+    demoUrl: "https://perebarcelopsicologo.com",
+    codeUrl: "https://github.com/mtmarctoni/perebarcelopsicologo",
+  },
+  {
+    en: {
+      title: "Fantasy Football Assistant",
+      description:
+        "My assistant for a fantasy football league. It estimates the points of every player from past matches, injuries and betting odds, and sets my team before each deadline. Before it spends any of my budget, it asks me on Telegram.",
+    },
+    es: {
+      title: "Asistente para mi Liga Fantasy",
+      description:
+        "Mi asistente para una liga fantasy de fútbol. Estima los puntos de cada jugador con sus partidos, las lesiones y las cuotas de apuestas, y pone mi equipo antes de cada jornada. Antes de gastar presupuesto, me pregunta por Telegram.",
+    },
+    image: futmondoBotImage,
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Telegram", "Vitest"],
+    codeUrl: "https://github.com/mtmarctoni/futmondobot",
+  },
+  {
+    en: {
+      title: "Official Bulletin Reader",
+      description:
+        "Each issue of the official bulletin of the Balearic Islands has dozens of documents. This tool checks them all and emails only the ones that matter, such as new subsidies for solar energy. It also says when a customer is named in one.",
+    },
+    es: {
+      title: "Lector del Boletín Oficial",
+      description:
+        "Cada número del boletín oficial de las Islas Baleares trae decenas de documentos. Esta herramienta los revisa todos y envía por correo solo los que importan, como las nuevas ayudas a la energía solar. También avisa si en alguno aparece un cliente.",
+    },
+    image: bulletinReaderImage,
+    tags: ["Node.js", "TypeScript", "Cheerio", "Nodemailer", "Vitest"],
+    codeUrl: "https://github.com/mtmarctoni/webscrapingboib",
+  },
+];

@@ -1,24 +1,23 @@
 ---
 import { getImage, Image } from "astro:assets";
-import defaultImage from "@/assets/projects/default-web3-image.jpg";
 import type { Project } from "../sections/Projects.astro";
 import NoiseTexture from "../ui/NoiseTexture.astro";
 
 interface Props {
   buttonCode: string;
   buttonDemo: string;
+  imageAlt: string;
   project: Project;
 }
 
-const { project, buttonCode, buttonDemo } = Astro.props as Props;
-const image = project.image ?? defaultImage;
+const { project, buttonCode, buttonDemo, imageAlt } = Astro.props as Props;
 // CSS backgrounds are never lazy-loaded, and this one is blurred, so a tiny copy is enough.
-const blurredBackground = await getImage({ src: image, width: 64 });
+const blurredBackground = await getImage({ src: project.image, width: 64 });
 ---
 
+<!-- Five cards in two columns would leave a gap, so the first card fills a whole row. -->
 <div
-  class="project-card flex flex-col h-full relative bg-bg-secondary rounded-xl overflow-hidden shadow-lg md:hover:shadow-xl md:hover:border-primary/70 md:hover:scale-107 transition-transform ease-in-out duration-750 border border-fg-alt group"
-  data-category={project.category}
+  class="project-card flex flex-col lg:first:col-span-2 lg:first:flex-row h-full relative bg-bg-secondary rounded-xl overflow-hidden shadow-lg md:hover:shadow-xl md:hover:border-primary/70 md:hover:scale-107 transition-transform ease-in-out duration-750 border border-fg-alt group"
 >
   <!-- noise texture overlay -->
   <NoiseTexture
@@ -29,31 +28,17 @@ const blurredBackground = await getImage({ src: image, width: 64 });
     backgroundOpacity={25}
   />
 
-  <div class="absolute top-3 right-3 z-10 flex flex-col items-end gap-2">
-    <span
-      class:list={[
-        "px-3 py-1 rounded-full text-sm font-medium",
-        {
-          hidden: project.status === "completed",
-          "bg-accent-secondary/60 text-white/90": project.status !== "completed",
-        },
-      ]}
-    >
-      {project.status === "completed" ? "Completed" : "Ongoing"}
-    </span>
-  </div>
-
-  <div class="relative h-48 overflow-hidden">
+  <div class="relative h-48 lg:group-first:h-auto lg:group-first:w-[46%] overflow-hidden">
     <Image
-      src={image}
-      alt={`Screenshot of ${project.title}`}
+      src={project.image}
+      alt={`${imageAlt} ${project.title}`}
       width={500}
       widths={[420, 840, 1260]}
       sizes="(min-width: 768px) 420px, 100vw"
       class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
     />
     <div
-      class="scroll-element absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 md:group-hover:opacity-100 transition-opacity flex items-end p-4"
+      class="scroll-element absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 md:group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity flex items-end p-4"
     >
       <div class="flex gap-2">
         {
@@ -62,7 +47,8 @@ const blurredBackground = await getImage({ src: image, width: 64 });
               href={project.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              class="px-3 py-1 bg-accent text-gray-200 rounded-full text-sm font-medium hover:bg-accent/50 transition-colors hover:text-white cursor-pointer"
+              aria-label={`${buttonDemo}: ${project.title}`}
+              class="px-3 py-1 bg-accent text-white dark:text-bg rounded-full text-sm font-medium hover:bg-accent/80 transition-colors cursor-pointer"
             >
               {buttonDemo}
             </a>
@@ -72,7 +58,8 @@ const blurredBackground = await getImage({ src: image, width: 64 });
           href={project.codeUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="px-3 py-1 bg-primary text-gray-300 rounded-full text-sm font-medium hover:bg-primary/50 transition-colors hover:text-white cursor-pointer"
+          aria-label={`${buttonCode}: ${project.title}`}
+          class="px-3 py-1 bg-primary text-white dark:text-bg rounded-full text-sm font-medium hover:bg-primary/80 transition-colors cursor-pointer"
         >
           {buttonCode}
         </a>
@@ -80,11 +67,11 @@ const blurredBackground = await getImage({ src: image, width: 64 });
     </div>
   </div>
 
-  <div class="p-6 flex flex-col flex-1">
+  <div class="relative p-6 flex flex-col flex-1">
     <h3 class="text-xl font-bold mb-2">{project.title}</h3>
     <p class="text-fg mb-4">{project.description}</p>
 
-    <div class="flex flex-wrap gap-2 mb-4">
+    <div class="flex flex-wrap gap-2">
       {
         project.tags.map((tag: string) => (
           <span class="z-20 px-2 py-1 border-1 border-primary/20 bg-accent/20 text-fg rounded-full text-xs hover:bg-accent/70">
@@ -92,13 +79,6 @@ const blurredBackground = await getImage({ src: image, width: 64 });
           </span>
         ))
       }
-    </div>
-    <div class="mt-auto flex justify-end">
-      <span
-        class="z-10 px-4 py-1 rounded-full text-sm font-bold bg-gradient-to-r from-primary to-secondary text-bg shadow-lg tracking-wide"
-      >
-        {project.category}
-      </span>
     </div>
   </div>
 </div>
