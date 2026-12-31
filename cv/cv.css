@@ -212,6 +212,10 @@ li::before {
   margin-top: 0.05rem;
 }
 
+.also {
+  margin-top: 0.4rem;
+}
+
 .link,
 .contact a {
   color: var(--accent);
