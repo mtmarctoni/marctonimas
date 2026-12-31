@@ -8,9 +8,6 @@ export const backgroundPreview = {
       "I started writing code as a scientist: simulations of quantum systems, molecular dynamics at ICMAB-CSIC, and LabVIEW programs at ICFO. In solar energy I led a technical department and wrote the software it worked with. Since 2024 I build for the web full time. Today I run a multilingual Next.js website for an international intellectual-property services firm, and I measure before I claim.",
     experienceTitle: "Key Experience",
     skillsTitle: "Core Skills",
-    web3Title: "Web3 Focus",
-    web3Description:
-      "Ethereum is my playground. I build with Solidity, Foundry and Chainlink, with Next.js front ends. One example is foundry-lottery, a lottery on Ethereum that uses Chainlink VRF for fair randomness.",
     viewFullBackground: "View My Full Background",
     relevantExperience: [
       {
@@ -20,7 +17,7 @@ export const backgroundPreview = {
         highlights: [
           "Run a multilingual Next.js website for an international intellectual-property services firm at MVST. Since mid-2026 I take its technical decisions.",
           "Brought Largest Contentful Paint on its slowest campaign page from about 3.2 s to 1.25 s (lab tests), and raised the home page Lighthouse accessibility score from 84 to the mid-90s.",
-          "Built my own AI code review agents, and Ethereum apps with Solidity and Foundry.",
+          "Built my own AI review agents, which check my code before a person reads it.",
         ],
         skills: [
           "Next.js",
@@ -28,7 +25,7 @@ export const backgroundPreview = {
           "React",
           "Web Performance",
           "Web Accessibility",
-          "Solidity",
+          "AI Agents",
         ],
       },
       {
@@ -64,9 +61,6 @@ export const backgroundPreview = {
       "Empecé a programar como científico: simulaciones de sistemas cuánticos, dinámica molecular en el ICMAB-CSIC y programas en LabVIEW en el ICFO. En la energía solar dirigí un departamento técnico y escribí el software con el que trabajaba. Desde 2024 me dedico a la web a tiempo completo. Hoy llevo una web multilingüe en Next.js para una empresa internacional de servicios de propiedad intelectual, y antes de afirmar algo, lo mido.",
     experienceTitle: "Experiencia Clave",
     skillsTitle: "Habilidades Principales",
-    web3Title: "Enfoque en Web3",
-    web3Description:
-      "Ethereum es mi campo de pruebas. Desarrollo con Solidity, Foundry y Chainlink, con front end en Next.js. Un ejemplo es foundry-lottery, una lotería en Ethereum que usa Chainlink VRF para un sorteo justo.",
     viewFullBackground: "Ver Mi Historial Completo",
     relevantExperience: [
       {
@@ -76,7 +70,7 @@ export const backgroundPreview = {
         highlights: [
           "Llevo en MVST una web multilingüe en Next.js para una empresa internacional de servicios de propiedad intelectual. Desde mediados de 2026 tomo sus decisiones técnicas.",
           "Bajé el Largest Contentful Paint de su página de campaña más lenta de unos 3,2 s a 1,25 s (pruebas de laboratorio) y subí la accesibilidad de Lighthouse en la portada de 84 a más de 90.",
-          "He creado mis propios agentes de IA para revisar código, y aplicaciones en Ethereum con Solidity y Foundry.",
+          "He creado mis propios agentes de IA, que revisan mi código antes de que lo lea una persona.",
         ],
         skills: [
           "Next.js",
@@ -84,7 +78,7 @@ export const backgroundPreview = {
           "React",
           "Rendimiento Web",
           "Accesibilidad Web",
-          "Solidity",
+          "Agentes de IA",
         ],
       },
       {

@@ -15,7 +15,7 @@ export const translations = {
     "site.description":
       "Full-Stack Engineer at MVST, physicist by training. 13 years of code in science, solar energy and the web.",
     "site.keywords":
-      "full-stack engineer, typescript, next.js, web performance, accessibility, blockchain, portfolio",
+      "full-stack engineer, typescript, next.js, web performance, accessibility, ai agents, portfolio",
 
     "person.name": MY_NAME_LOGO,
     "person.url": MY_WEB,
@@ -102,9 +102,7 @@ export const translations = {
         text: " for an international intellectual-property services firm: its performance, its accessibility and the production side. Next to it I build my own ",
       },
       { text: "AI review agents", className: "font-semibold text-secondary" },
-      { text: ", which check my code before a person reads it. " },
-      { text: "Ethereum", className: "font-semibold text-secondary" },
-      { text: " is my playground, with Solidity and Foundry." },
+      { text: ", which check my code before a person reads it." },
     ],
     "about.learn_more_background": [
       { text: "Learn more about my " },
@@ -144,11 +142,10 @@ export const translations = {
     "contact.title": "Get In Touch",
     "contact.get_in_touch": "Let's Talk",
     "contact.invite":
-      "Whether you have questions, ideas, or just want to chat, I'd love to hear from you. Let's start a conversation and see where it leads!",
+      "Ask me about web performance, accessibility, or how to make AI agents check their own work.",
     "contact.quote":
-      "To give real service you must add something which cannot be bought or measured with money, and that is sincerity and integrity.",
-    "contact.description":
-      "Interested in working together? Have a project in mind? Feel free to reach out!",
+      "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+    "contact.quote_author": "Richard Feynman, physicist, 1974",
     "contact.cta": "Contact Me",
 
     // Footer
@@ -160,7 +157,7 @@ export const translations = {
 
     // languages
     "languages.title": "Languages",
-    "languages.description": "Speak, Code and Design",
+    "languages.description": "The ones I speak",
     "languages.spanish": "Spanish",
     "languages.spanish_level": "Native",
     "languages.catalan": "Catalan",
@@ -177,7 +174,7 @@ export const translations = {
     "site.description":
       "Ingeniero Full-Stack en MVST, físico de formación. 13 años de código en ciencia, energía solar y web.",
     "site.keywords":
-      "ingeniero full-stack, typescript, next.js, rendimiento web, accesibilidad, blockchain, portafolio",
+      "ingeniero full-stack, typescript, next.js, rendimiento web, accesibilidad, agentes de ia, portafolio",
 
     "person.name": MY_NAME_LOGO,
     "person.url": `${MY_WEB}/es`,
@@ -266,9 +263,7 @@ export const translations = {
         text: " para una empresa internacional de servicios de propiedad intelectual: su rendimiento, su accesibilidad y la parte de producción. Además, he creado mis propios ",
       },
       { text: "agentes de revisión con IA", className: "font-semibold text-secondary" },
-      { text: ", que revisan mi código antes de que lo lea una persona. " },
-      { text: "Ethereum", className: "font-semibold text-secondary" },
-      { text: " es mi campo de pruebas, con Solidity y Foundry." },
+      { text: ", que revisan mi código antes de que lo lea una persona." },
     ],
     "about.learn_more_background": [
       { text: "Conoce más sobre mi " },
@@ -308,11 +303,10 @@ export const translations = {
     "contact.title": "Contacto",
     "contact.get_in_touch": "Hablemos",
     "contact.invite":
-      "Si tienes preguntas, ideas o simplemente quieres charlar, me encantaría saber de ti. ¡Empecemos y a ver hasta dónde llegamos!",
+      "Pregúntame por el rendimiento web, la accesibilidad o cómo hacer que los agentes de IA revisen su propio trabajo.",
     "contact.quote":
-      "Para ofrecer un servicio genuino, hay que agregar algo que no se compra ni se mide con dinero, y eso es sinceridad e integridad.",
-    "contact.description":
-      "¿Interesado en trabajar juntos? ¿Tienes un proyecto en mente? ¡No dudes en contactarme!",
+      "El primer principio es que no debes engañarte a ti mismo, y tú eres la persona más fácil de engañar.",
+    "contact.quote_author": "Richard Feynman, físico, 1974",
     "contact.cta": "Contáctame",
 
     // Footer
@@ -324,7 +318,7 @@ export const translations = {
 
     // languages
     "languages.title": "Idiomas",
-    "languages.description": "que Hablo, Programo y Diseño",
+    "languages.description": "Los que hablo",
     "languages.spanish": "Castellano",
     "languages.spanish_level": "Nativo",
     "languages.catalan": "Catalán",
