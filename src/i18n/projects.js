@@ -19,10 +19,10 @@ export const projectSection = {
       {
         title: "Personal Finance Tracker",
         description:
-          "A comprehensive personal finance management application. Tracking income, expenses, and investments in one place with powerful analytics and reporting features.",
+          'The app I use for my own money. I type an expense, photograph the receipt, or tell an AI agent "15 euros on gas". It fills in the rest and shows me where the money goes.',
         image: finanzappImage,
         tags: ["Nextjs", "API", "Tailwind", "Vercel", "PostgreSQL", "NeonDB"],
-        demoUrl: "https://finanzapp-unicap.vercel.app/",
+        demoUrl: "",
         codeUrl: "https://github.com/mtmarctoni/finanzapp",
         status: "completed",
         category: "full-stack",
@@ -176,10 +176,10 @@ export const projectSection = {
       {
         title: "Gestor de Finanzas Personales",
         description:
-          "Una aplicación integral para la gestión de finanzas personales. Permite el seguimiento de ingresos, gastos e inversiones en un solo lugar, con potentes funciones de análisis y generación de informes.",
+          "La app con la que llevo mis cuentas. Escribo un gasto, hago una foto al ticket o le digo a un agente de IA «15 euros de gasolina». La app completa el resto y me enseña en qué se va el dinero.",
         image: finanzappImage,
         tags: ["Nextjs", "API", "Tailwind", "Vercel", "PostgreSQL", "NeonDB"],
-        demoUrl: "https://finanzapp-unicap.vercel.app/",
+        demoUrl: "",
         codeUrl: "https://github.com/mtmarctoni/finanzapp",
         status: "completed",
         category: "full-stack",
